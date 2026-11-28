@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-28 18:03",
+  "version": "2026-11-28 23:44",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -6800,7 +6800,8 @@
       "l": "https://tv.alterna.ar/alternatv.png",
       "r": "720p",
       "u": [
-        "https://tv.alterna.ar/live.m3u8"
+        "https://tv.alterna.ar/live.m3u8",
+        "https://tv.alterna.ar/web/live.m3u8"
       ],
       "n24": 1
     },
@@ -12006,8 +12007,7 @@
       "l": "https://blogger.googleusercontent.com/img/a/AVvXsEgao1fVZ7tV_ExJErlM5JsI8Rxv5TXJSU7ZE6p-g_qSXOiRKrAjCmX650Aw1PYv6cPqML3eKDQGZ_Z5BPYpeLwwAbZay3g4mpTVBW9Xs5D9nEVPD1i9xfOKQsRCFrOJhBgRt9L9yhfLimbu7S4Ozio2tiZ5uc45lRtyS6RjMpI-Ts1n2m_THG8K19R4STns=w800",
       "r": "720p",
       "u": [
-        "https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8",
-        "https://streamtv.intervenhosting.net:3228/live/abejalestvlive.m3u8"
+        "https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8"
       ]
     },
     {
