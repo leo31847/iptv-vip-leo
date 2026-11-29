@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-28 23:44",
+  "version": "2026-11-29 06:17",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -4405,8 +4405,7 @@
       "l": "https://i.imgur.com/WIeZMKT.png",
       "r": "1080p",
       "u": [
-        "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-samsungspain/playlist.m3u8",
-        "http://190.93.224.42/KANAL-D-DRAMA/index.m3u8"
+        "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-samsungspain/playlist.m3u8"
       ]
     },
     {
@@ -8919,8 +8918,7 @@
       "l": "https://rhk91h.infiniteuploads.cloud/2025/08/Logo-ITV-Patagonia.jpg",
       "r": "720p",
       "u": [
-        "https://redirector.dps.live/hls/itv/playlist.m3u8",
-        "https://unlimited1-us.dps.live/itv/itv.smil/playlist.m3u8"
+        "https://redirector.dps.live/hls/itv/playlist.m3u8"
       ]
     },
     {
@@ -10105,8 +10103,7 @@
       "l": "https://i.imgur.com/4aHrD2l.jpeg",
       "r": "720p",
       "u": [
-        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8",
-        "https://live-evg8.tv360.bitel.com.pe/bitel/antenasurtv/playlist.m3u8"
+        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8"
       ]
     },
     {
@@ -10585,8 +10582,7 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/LaTele_Per%C3%BA_2018_Logo.png/960px-LaTele_Per%C3%BA_2018_Logo.png",
       "r": "1080p",
       "u": [
-        "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion",
-        "http://190.93.224.42/LA-TELE/index.m3u8"
+        "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion"
       ]
     },
     {
@@ -12007,7 +12003,8 @@
       "l": "https://blogger.googleusercontent.com/img/a/AVvXsEgao1fVZ7tV_ExJErlM5JsI8Rxv5TXJSU7ZE6p-g_qSXOiRKrAjCmX650Aw1PYv6cPqML3eKDQGZ_Z5BPYpeLwwAbZay3g4mpTVBW9Xs5D9nEVPD1i9xfOKQsRCFrOJhBgRt9L9yhfLimbu7S4Ozio2tiZ5uc45lRtyS6RjMpI-Ts1n2m_THG8K19R4STns=w800",
       "r": "720p",
       "u": [
-        "https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8"
+        "https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8",
+        "https://streamtv.intervenhosting.net:3228/live/abejalestvlive.m3u8"
       ]
     },
     {
@@ -16452,7 +16449,8 @@
       "r": "1080p",
       "u": [
         "https://viewhn.com/jbn_live/enlace/playlist.m3u8",
-        "https://tv.webmedialive.com/jbn_live/enlace/playlist.m3u8"
+        "https://tv.webmedialive.com/jbn_live/enlace/playlist.m3u8",
+        "https://us-mia1-p-e-ml19.cdn.vcstrm.com/jbn_live/enlace/playlist.m3u8"
       ]
     },
     {
