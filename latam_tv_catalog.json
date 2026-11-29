@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-29 16:51",
+  "version": "2026-11-29 23:54",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -761,8 +761,7 @@
       "l": "",
       "r": "1080p",
       "u": [
-        "http://190.61.42.218:9000/play/a01t/index.m3u8",
-        "https://live-edge-par-1.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC021/live-telepacifico/index.m3u8"
+        "http://190.61.42.218:9000/play/a01t/index.m3u8"
       ]
     },
     {
@@ -8760,8 +8759,8 @@
       "r": "720p",
       "u": [
         "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=TDTCh4nnelsES",
-        "https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsES",
-        "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=IPTVgh26"
+        "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=IPTVgh26",
+        "https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsES"
       ]
     },
     {
@@ -10070,7 +10069,8 @@
       "l": "https://i.imgur.com/22ebHAX.jpeg",
       "r": "720p",
       "u": [
-        "https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8"
+        "https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8",
+        "https://videoserver.tmcreativos.com:19360/amazonicatv/amazonicatv.m3u8"
       ]
     },
     {
@@ -10104,7 +10104,8 @@
       "l": "https://i.imgur.com/4aHrD2l.jpeg",
       "r": "720p",
       "u": [
-        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8"
+        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8",
+        "https://live-evg8.tv360.bitel.com.pe/bitel/antenasurtv/playlist.m3u8"
       ]
     },
     {
@@ -10230,8 +10231,7 @@
       "l": "https://i.imgur.com/stvzqzd.png",
       "r": "720p",
       "u": [
-        "https://tv.bitstreaming.net:3789/live/cdntvlive.m3u8",
-        "https://live-evg10.tv360.bitel.com.pe/bitel/cadenatv/playlist.m3u8"
+        "https://tv.bitstreaming.net:3789/live/cdntvlive.m3u8"
       ],
       "n24": 1
     },
@@ -10243,8 +10243,7 @@
       "l": "https://i.imgur.com/stvzqzd.png",
       "r": "HD",
       "u": [
-        "https://tv.bitstreaming.net:3789/live/cdntvlive.m3u8",
-        "https://live-evg10.tv360.bitel.com.pe/bitel/cadenatv/playlist.m3u8"
+        "https://tv.bitstreaming.net:3789/live/cdntvlive.m3u8"
       ]
     },
     {
@@ -10266,8 +10265,7 @@
       "l": "https://i.imgur.com/Kfdkm06.png",
       "r": "720p",
       "u": [
-        "https://play.agenciastreaming.com:8081/tvwanka/tracks-v1/index.fmp4.m3u8",
-        "https://live-evg11.tv360.bitel.com.pe/bitel/tvwanka/playlist.m3u8"
+        "https://play.agenciastreaming.com:8081/tvwanka/tracks-v1/index.fmp4.m3u8"
       ]
     },
     {
@@ -12004,8 +12002,7 @@
       "l": "https://blogger.googleusercontent.com/img/a/AVvXsEgao1fVZ7tV_ExJErlM5JsI8Rxv5TXJSU7ZE6p-g_qSXOiRKrAjCmX650Aw1PYv6cPqML3eKDQGZ_Z5BPYpeLwwAbZay3g4mpTVBW9Xs5D9nEVPD1i9xfOKQsRCFrOJhBgRt9L9yhfLimbu7S4Ozio2tiZ5uc45lRtyS6RjMpI-Ts1n2m_THG8K19R4STns=w800",
       "r": "720p",
       "u": [
-        "https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8",
-        "https://streamtv.intervenhosting.net:3228/live/abejalestvlive.m3u8"
+        "https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8"
       ]
     },
     {
@@ -15166,7 +15163,8 @@
       "l": "https://i.imgur.com/XwmUbfp.png",
       "r": "1080p",
       "u": [
-        "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8"
+        "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8",
+        "https://rds3gen.desdeparaguay.net/venusmedia/venusmedia/.m3u8"
       ]
     },
     {
