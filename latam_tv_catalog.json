@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-29 23:54",
+  "version": "2026-11-30 06:57",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -261,7 +261,8 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Disney_Channel_logo.svg/512px-Disney_Channel_logo.svg.png",
       "r": "1080p",
       "u": [
-        "http://181.78.23.26:45000/play/a01b"
+        "http://181.78.23.26:45000/play/a01b",
+        "http://87.120.179.187:8000/play/a010"
       ]
     },
     {
@@ -272,7 +273,6 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Cartoonito_logo_2021.svg/512px-Cartoonito_logo_2021.svg.png",
       "r": "1080p",
       "u": [
-        "http://190.61.42.218:9000/play/a05r/index.m3u8",
         "http://45.186.106.207:8000/play/a005/index.m3u8"
       ]
     },
@@ -284,7 +284,8 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/512px-Cartoon_Network_2010_logo.svg.png",
       "r": "1080p",
       "u": [
-        "http://45.186.106.207:8000/play/a07l/index.m3u8"
+        "http://45.186.106.207:8000/play/a07l/index.m3u8",
+        "http://87.120.179.187:8000/play/a011"
       ]
     },
     {
@@ -479,7 +480,8 @@
       "r": "1080p",
       "u": [
         "http://181.78.23.26:45000/play/a030",
-        "http://45.186.106.207:8000/play/a00j/index.m3u8"
+        "http://45.186.106.207:8000/play/a00j/index.m3u8",
+        "http://87.120.179.187:8000/play/a00o"
       ]
     },
     {
@@ -503,7 +505,8 @@
       "r": "1080p",
       "u": [
         "http://181.78.23.26:45000/play/a008",
-        "http://45.186.106.207:8000/play/a027/index.m3u8"
+        "http://45.186.106.207:8000/play/a027/index.m3u8",
+        "http://87.120.179.187:8000/play/a013"
       ]
     },
     {
@@ -4718,9 +4721,7 @@
       "l": "https://platform-static.cdn.mdstrm.com/player/logo/5efe501c21d05a0722152f6d.png",
       "r": "HD",
       "u": [
-        "http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8",
-        "http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8?null=0",
-        "http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8?null=0?ref=http://www.multimedios.com"
+        "http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8"
       ]
     },
     {
@@ -8929,6 +8930,7 @@
       "l": "https://i.imgur.com/U62q2eM.png",
       "r": "720p",
       "u": [
+        "https://video.juntostvchile.cl:8879/hls/web-jntv.m3u8",
         "http://45.70.201.81:8000/play/a019/index.m3u8"
       ]
     },
@@ -10104,8 +10106,7 @@
       "l": "https://i.imgur.com/4aHrD2l.jpeg",
       "r": "720p",
       "u": [
-        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8",
-        "https://live-evg8.tv360.bitel.com.pe/bitel/antenasurtv/playlist.m3u8"
+        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8"
       ]
     },
     {
@@ -10231,7 +10232,8 @@
       "l": "https://i.imgur.com/stvzqzd.png",
       "r": "720p",
       "u": [
-        "https://tv.bitstreaming.net:3789/live/cdntvlive.m3u8"
+        "https://tv.bitstreaming.net:3789/live/cdntvlive.m3u8",
+        "https://live-evg10.tv360.bitel.com.pe/bitel/cadenatv/playlist.m3u8"
       ],
       "n24": 1
     },
@@ -10243,7 +10245,8 @@
       "l": "https://i.imgur.com/stvzqzd.png",
       "r": "HD",
       "u": [
-        "https://tv.bitstreaming.net:3789/live/cdntvlive.m3u8"
+        "https://tv.bitstreaming.net:3789/live/cdntvlive.m3u8",
+        "https://live-evg10.tv360.bitel.com.pe/bitel/cadenatv/playlist.m3u8"
       ]
     },
     {
@@ -10265,7 +10268,8 @@
       "l": "https://i.imgur.com/Kfdkm06.png",
       "r": "720p",
       "u": [
-        "https://play.agenciastreaming.com:8081/tvwanka/tracks-v1/index.fmp4.m3u8"
+        "https://play.agenciastreaming.com:8081/tvwanka/tracks-v1/index.fmp4.m3u8",
+        "https://live-evg11.tv360.bitel.com.pe/bitel/tvwanka/playlist.m3u8"
       ]
     },
     {
@@ -10798,7 +10802,6 @@
       "l": "https://i.imgur.com/Wkdibpv.png",
       "r": "720p",
       "u": [
-        "https://live-evg8.tv360.bitel.com.pe/bitel/ozonotv/playlist.m3u8",
         "http://vps.chasquirouter.com/salida/ozono.m3u8"
       ]
     },
@@ -17058,7 +17061,8 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/National_Geographic_logo.svg/512px-National_Geographic_logo.svg.png",
       "r": "1080p",
       "u": [
-        "http://138.121.15.230:9002/NAT-GEO/index.m3u8"
+        "http://138.121.15.230:9002/NAT-GEO/index.m3u8",
+        "http://87.120.179.187:8000/play/a02f"
       ]
     },
     {
