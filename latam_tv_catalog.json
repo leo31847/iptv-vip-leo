@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-30 21:02",
+  "version": "2026-12-01 10:32",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -345,7 +345,7 @@
       "u": [
         "http://138.121.15.230:9002/TELENOVELAS/index.m3u8",
         "http://190.61.42.218:9000/play/a00k/index.m3u8",
-        "http://167.249.23.102:8000/play/a0g8/index.m3u8"
+        "http://181.78.211.244:8005/play/a09n"
       ]
     },
     {
@@ -380,7 +380,6 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/AMC_logo_2019.svg/512px-AMC_logo_2019.svg.png",
       "r": "1080p",
       "u": [
-        "http://138.121.15.230:9002/AMC/index.m3u8",
         "http://190.61.42.218:9000/play/a069/index.m3u8",
         "http://45.186.106.207:8000/play/a07y/index.m3u8"
       ]
@@ -633,8 +632,8 @@
       "r": "1080p",
       "u": [
         "https://streaming.onnethn.com/CARACOL_INTERNACIONAL/playlist.m3u8",
-        "http://167.249.23.102:8000/play/a0ax/index.m3u8",
-        "http://45.5.117.57:8200/play/a0e9/index.m3u8"
+        "http://45.5.117.57:8200/play/a0e9/index.m3u8",
+        "http://45.238.141.222:8000/play/a0oo/index.m3u8"
       ]
     },
     {
@@ -4386,8 +4385,7 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
       "r": "1080p",
       "u": [
-        "https://streaming.onnethn.com/HBO/playlist.m3u8",
-        "http://190.60.37.154:45000/play/a056/index.m3u8"
+        "https://streaming.onnethn.com/HBO/playlist.m3u8"
       ],
       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18"
     },
@@ -4724,7 +4722,8 @@
       "r": "HD",
       "u": [
         "http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8",
-        "http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8?null=0"
+        "http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8?null=0",
+        "http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8?null=0?ref=http://www.multimedios.com"
       ]
     },
     {
@@ -5413,7 +5412,8 @@
       "l": "https://i.imgur.com/Cw5k96N.png",
       "r": "1080p",
       "u": [
-        "https://tv.frecuenciaf.com/live/envivo_1080p4000kbs/index.m3u8"
+        "https://tv.frecuenciaf.com/live/envivo_1080p4000kbs/index.m3u8",
+        "https://tv.frecuenciaf.com/live/envivo.m3u8"
       ]
     },
     {
@@ -9521,7 +9521,6 @@
       "l": "https://i.imgur.com/nTVJcFA.png",
       "r": "720p",
       "u": [
-        "https://streaming.purum.cl/ritoquetv/index.m3u8",
         "https://v2.tustreaming.cl/unetev/index.m3u8"
       ]
     },
@@ -12006,7 +12005,7 @@
       "l": "https://blogger.googleusercontent.com/img/a/AVvXsEgao1fVZ7tV_ExJErlM5JsI8Rxv5TXJSU7ZE6p-g_qSXOiRKrAjCmX650Aw1PYv6cPqML3eKDQGZ_Z5BPYpeLwwAbZay3g4mpTVBW9Xs5D9nEVPD1i9xfOKQsRCFrOJhBgRt9L9yhfLimbu7S4Ozio2tiZ5uc45lRtyS6RjMpI-Ts1n2m_THG8K19R4STns=w800",
       "r": "720p",
       "u": [
-        "https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8"
+        "https://streamtv.intervenhosting.net:3228/live/abejalestvlive.m3u8"
       ]
     },
     {
