@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-01 10:32",
+  "version": "2026-12-02 10:29",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -356,8 +356,7 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Distrito_Comedia_logo.png/512px-Distrito_Comedia_logo.png",
       "r": "1080p",
       "u": [
-        "http://45.186.106.207:8000/play/a038/index.m3u8",
-        "http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8"
+        "http://45.186.106.207:8000/play/a038/index.m3u8"
       ]
     },
     {
@@ -368,8 +367,7 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/De_Pel%C3%ADcula_logo.png/512px-De_Pel%C3%ADcula_logo.png",
       "r": "1080p",
       "u": [
-        "http://38.19.41.46:8081/DEPELICULA/index.m3u8",
-        "http://15.204.196.147:22880/RECEPCION-DPELICULA-LATAM-FHD/video.m3u8"
+        "http://38.19.41.46:8081/DEPELICULA/index.m3u8"
       ]
     },
     {
@@ -380,6 +378,7 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/AMC_logo_2019.svg/512px-AMC_logo_2019.svg.png",
       "r": "1080p",
       "u": [
+        "http://138.121.15.230:9002/AMC/index.m3u8",
         "http://190.61.42.218:9000/play/a069/index.m3u8",
         "http://45.186.106.207:8000/play/a07y/index.m3u8"
       ]
@@ -552,7 +551,6 @@
       "r": "1080p",
       "u": [
         "http://181.78.23.26:45000/play/a02h",
-        "http://190.61.42.218:9000/play/a0a2/index.m3u8",
         "http://38.134.250.110:8000/play/a00i/index.m3u8"
       ]
     },
@@ -3242,7 +3240,8 @@
       "s": "Disfruta de los mejores conciertos musicales las 24 horas del día. Enciende tus sentidos con Concert Channe...",
       "u": [
         "https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6868152657543d1f8be4ece3/master.m3u8?advertisingId=&appName=web&appStoreUrl=&appVersion=DNT&app_name=&architecture=&buildVersion=&deviceDNT=0&deviceId=6868152657543d1f8be4ece3&deviceLat=&deviceLon=&deviceMake=web&deviceModel=web&deviceType=web&deviceVersion=DNT&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false&sid=904&terminate=false&userId=",
-        "http://45.186.106.207:8000/play/a02e/index.m3u8"
+        "http://45.186.106.207:8000/play/a02e/index.m3u8",
+        "http://45.167.1.138:8000/play/a04i"
       ]
     },
     {
@@ -4674,8 +4673,7 @@
       "l": "https://i.imgur.com/a/BRb8AVL.png",
       "r": "720p",
       "u": [
-        "https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8",
-        "https://acceso.mediosdecostarica.com:3873/live/bestclasicostvlive.m3u8"
+        "https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8"
       ],
       "n24": 1
     },
@@ -4892,7 +4890,8 @@
       "l": "https://lossantostv.com/logolstv.png",
       "r": "1080i",
       "u": [
-        "https://tiquiciatv.com/hls/lstv.m3u8"
+        "https://tiquiciatv.com/hls/lstv.m3u8",
+        "https://lstv.duckdns.org:449/hls/lstv.m3u8"
       ],
       "ref": "https://lossantostv.com"
     },
@@ -5285,8 +5284,7 @@
       "l": "https://i.imgur.com/edaAexc.png",
       "r": "720p",
       "u": [
-        "https://video.ejeserver.com/live/nets.m3u8",
-        "https://movil.ejeserver.com/live/nets.m3u8"
+        "https://video.ejeserver.com/live/nets.m3u8"
       ],
       "n24": 1
     },
@@ -8762,8 +8760,8 @@
       "r": "720p",
       "u": [
         "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=TDTCh4nnelsES",
-        "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=IPTVgh26",
-        "https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsES"
+        "https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsES",
+        "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=IPTVgh26"
       ]
     },
     {
@@ -9521,7 +9519,8 @@
       "l": "https://i.imgur.com/nTVJcFA.png",
       "r": "720p",
       "u": [
-        "https://v2.tustreaming.cl/unetev/index.m3u8"
+        "https://v2.tustreaming.cl/unetev/index.m3u8",
+        "https://streaming.purum.cl/ritoquetv/index.m3u8"
       ]
     },
     {
@@ -10408,7 +10407,8 @@
       "l": "https://i.imgur.com/crttwAR.png",
       "r": "HD",
       "u": [
-        "https://tv2.bitstreaming.net:3539/live/deltanetlive.m3u8"
+        "https://tv2.bitstreaming.net:3539/live/deltanetlive.m3u8",
+        "https://st.deltaboliviainstitucion.org:3778/hybrid/play.m3u8"
       ]
     },
     {
@@ -12005,7 +12005,8 @@
       "l": "https://blogger.googleusercontent.com/img/a/AVvXsEgao1fVZ7tV_ExJErlM5JsI8Rxv5TXJSU7ZE6p-g_qSXOiRKrAjCmX650Aw1PYv6cPqML3eKDQGZ_Z5BPYpeLwwAbZay3g4mpTVBW9Xs5D9nEVPD1i9xfOKQsRCFrOJhBgRt9L9yhfLimbu7S4Ozio2tiZ5uc45lRtyS6RjMpI-Ts1n2m_THG8K19R4STns=w800",
       "r": "720p",
       "u": [
-        "https://streamtv.intervenhosting.net:3228/live/abejalestvlive.m3u8"
+        "https://streamtv.intervenhosting.net:3228/live/abejalestvlive.m3u8",
+        "https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8"
       ]
     },
     {
@@ -15232,7 +15233,8 @@
       "l": "https://i.imgur.com/FcciYMD.png",
       "r": "HD",
       "u": [
-        "https://tv2.bitstreaming.net:3539/live/deltanetlive.m3u8"
+        "https://tv2.bitstreaming.net:3539/live/deltanetlive.m3u8",
+        "https://st.deltaboliviainstitucion.org:3778/hybrid/play.m3u8"
       ]
     },
     {
@@ -15489,8 +15491,7 @@
       "l": "https://unifranz.edu.bo/wp-content/themes/unifranz-web/public/images/logos/logo-light-min.442cee.svg",
       "r": "720p",
       "u": [
-        "https://edge.enhdtv.com/8192/index.m3u8",
-        "https://live.enhdtv.com:8081/8192/index.m3u8"
+        "https://edge.enhdtv.com/8192/index.m3u8"
       ]
     },
     {
@@ -16256,7 +16257,7 @@
       "l": "https://i.imgur.com/Jytpy32.png",
       "r": "1080p",
       "u": [
-        "https://tv.webmedialive.com/azatvhn/live/playlist.m3u8"
+        "https://novacasthd.com/hls/azatvhn/index.m3u8"
       ]
     },
     {
