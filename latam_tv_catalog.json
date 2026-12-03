@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-02 10:29",
+  "version": "2026-12-03 14:49",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -551,6 +551,7 @@
       "r": "1080p",
       "u": [
         "http://181.78.23.26:45000/play/a02h",
+        "http://190.61.42.218:9000/play/a0a2/index.m3u8",
         "http://38.134.250.110:8000/play/a00i/index.m3u8"
       ]
     },
@@ -5284,7 +5285,8 @@
       "l": "https://i.imgur.com/edaAexc.png",
       "r": "720p",
       "u": [
-        "https://video.ejeserver.com/live/nets.m3u8"
+        "https://video.ejeserver.com/live/nets.m3u8",
+        "https://movil.ejeserver.com/live/nets.m3u8"
       ],
       "n24": 1
     },
@@ -6764,9 +6766,7 @@
       "l": "https://i.imgur.com/mSn7ACs.png",
       "r": "HD",
       "u": [
-        "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8",
-        "http://www.coninfo.net:1935/tvcinco/live1/chunklist_dl.m3u8?null=0",
-        "http://www.coninfo.net:1935/tvcinco/live2/playlist.m3u8"
+        "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8"
       ]
     },
     {
@@ -7491,8 +7491,7 @@
       "r": "HD",
       "u": [
         "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8",
-        "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8",
-        "https://canaletaplus.com:3922/live/cosmoslive.m3u8"
+        "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8"
       ]
     },
     {
@@ -7504,8 +7503,7 @@
       "r": "HD",
       "u": [
         "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8",
-        "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8",
-        "https://canaletaplus.com:3922/live/cosmoslive.m3u8"
+        "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8"
       ]
     },
     {
@@ -7736,8 +7734,7 @@
       "l": "https://i.imgur.com/lJCIqYn.png",
       "r": "720p",
       "u": [
-        "https://617c5175c970b.streamlock.net:4444/tvlink/live/playlist.m3u8",
-        "http://www.coninfo.net:1935/tvlink/live/playlist.m3u8"
+        "https://617c5175c970b.streamlock.net:4444/tvlink/live/playlist.m3u8"
       ]
     },
     {
@@ -8930,7 +8927,6 @@
       "l": "https://i.imgur.com/U62q2eM.png",
       "r": "720p",
       "u": [
-        "https://video.juntostvchile.cl:8879/hls/web-jntv.m3u8",
         "http://45.70.201.81:8000/play/a019/index.m3u8"
       ]
     },
@@ -10350,8 +10346,7 @@
       "r": "HD",
       "u": [
         "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8",
-        "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8",
-        "https://canaletaplus.com:3922/live/cosmoslive.m3u8"
+        "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8"
       ]
     },
     {
@@ -10676,7 +10671,8 @@
       "l": "https://i.imgur.com/zK1YcpJ.png",
       "r": "720p",
       "u": [
-        "https://live-evg5.tv360.bitel.com.pe/bitel/megatv/playlist.m3u8"
+        "https://live-evg5.tv360.bitel.com.pe/bitel/megatv/playlist.m3u8",
+        "https://7.innovatestream.pe:19360/megatvjaen/megatvjaen.m3u8"
       ]
     },
     {
@@ -11184,8 +11180,7 @@
       "l": "https://i.imgur.com/AsdBQa3.png",
       "r": "720p",
       "u": [
-        "https://live-evg11.tv360.bitel.com.pe/bitel/turbomixSRT/playlist.m3u8",
-        "https://7.innovatestream.pe:19360/turbomixoficial/turbomixoficial.m3u8"
+        "https://live-evg11.tv360.bitel.com.pe/bitel/turbomixSRT/playlist.m3u8"
       ]
     },
     {
@@ -13590,7 +13585,8 @@
       "l": "https://www.vivalivetv.com/public/files/shows/0/1/2951-294x165-FFFFFF.jpg",
       "r": "720p",
       "u": [
-        "https://vdopanel.jlahozconsulting.com:3303/live/makinalive.m3u8"
+        "https://vdopanel.jlahozconsulting.com:3303/live/makinalive.m3u8",
+        "https://vdopanel.jlahozconsulting.com/p/3303/live/makinalive.m3u8"
       ],
       "n24": 1
     },
@@ -14896,8 +14892,7 @@
       "r": "720p",
       "u": [
         "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8",
-        "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8",
-        "https://canaletaplus.com:3922/live/cosmoslive.m3u8"
+        "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8"
       ]
     },
     {
@@ -15491,7 +15486,8 @@
       "l": "https://unifranz.edu.bo/wp-content/themes/unifranz-web/public/images/logos/logo-light-min.442cee.svg",
       "r": "720p",
       "u": [
-        "https://edge.enhdtv.com/8192/index.m3u8"
+        "https://edge.enhdtv.com/8192/index.m3u8",
+        "https://live.enhdtv.com:8081/8192/index.m3u8"
       ]
     },
     {
@@ -15930,8 +15926,7 @@
       "l": "https://i.ibb.co/tLhcNTD/amigos-tv-chiquimula.png",
       "r": "480p",
       "u": [
-        "https://antmedia.cablevisionrobles.com:5443/LiveApp/streams/CqwAgRagMvBNYN8c1731608980342.m3u8",
-        "http://45.166.93.156:9999/play/a0j2/index.m3u8"
+        "https://antmedia.cablevisionrobles.com:5443/LiveApp/streams/CqwAgRagMvBNYN8c1731608980342.m3u8"
       ]
     },
     {
