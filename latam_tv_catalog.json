@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-03 14:49",
+  "version": "2026-12-04 09:01",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -574,7 +574,7 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Canal_1_Colombia_logo_2017.svg/512px-Canal_1_Colombia_logo_2017.svg.png",
       "r": "1080p",
       "u": [
-        "http://190.109.2.92:8000/play/a010/index.m3u8"
+        "http://38.134.250.110:8000/play/a014/index.m3u8"
       ]
     },
     {
@@ -750,8 +750,7 @@
       "ref": "https://player.instantvideocloud.net/",
       "u": [
         "http://181.78.23.26:45000/play/a033",
-        "http://190.61.42.218:9000/play/a06g/index.m3u8",
-        "http://181.78.82.130:8000/play/a0rs/index.m3u8"
+        "http://190.61.42.218:9000/play/a06g/index.m3u8"
       ]
     },
     {
@@ -775,8 +774,7 @@
       "ref": "https://player.instantvideocloud.net/",
       "u": [
         "http://181.78.23.26:45000/play/a03e",
-        "http://190.61.42.218:9000/play/a01y/index.m3u8",
-        "http://181.78.82.130:8000/play/a0rt/index.m3u8"
+        "http://190.61.42.218:9000/play/a01y/index.m3u8"
       ]
     },
     {
@@ -859,8 +857,7 @@
       "l": "",
       "r": "1080p",
       "u": [
-        "https://5ab772334c39c.streamlock.net/live-teleislas/teleislas/playlist.m3u8",
-        "http://181.78.82.130:8000/play/a0rx/index.m3u8"
+        "https://5ab772334c39c.streamlock.net/live-teleislas/teleislas/playlist.m3u8"
       ]
     },
     {
@@ -871,8 +868,7 @@
       "l": "",
       "r": "1080p",
       "u": [
-        "http://138.121.15.230:9002/CANAL-CONGRESO/index.m3u8",
-        "http://181.78.82.130:8000/play/a0s1/index.m3u8"
+        "http://138.121.15.230:9002/CANAL-CONGRESO/index.m3u8"
       ]
     },
     {
@@ -929,8 +925,7 @@
       "l": "",
       "r": "1080p",
       "u": [
-        "http://181.78.23.26:45000/play/a051",
-        "http://181.78.82.130:8000/play/a0ry/index.m3u8"
+        "http://181.78.23.26:45000/play/a051"
       ]
     },
     {
@@ -4686,7 +4681,7 @@
       "l": "https://cloudfront-us-east-1.images.arcpublishing.com/gruponacion/2XI5OC6MQZFXXBDGMRRDOZSL2Q.jpg",
       "r": "HD",
       "u": [
-        "http://190.109.2.92:8000/play/a010/index.m3u8"
+        "http://38.134.250.110:8000/play/a014/index.m3u8"
       ]
     },
     {
@@ -7491,7 +7486,8 @@
       "r": "HD",
       "u": [
         "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8",
-        "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8"
+        "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8",
+        "https://canaletaplus.com:3922/live/cosmoslive.m3u8"
       ]
     },
     {
@@ -7503,7 +7499,8 @@
       "r": "HD",
       "u": [
         "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8",
-        "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8"
+        "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8",
+        "https://canaletaplus.com:3922/live/cosmoslive.m3u8"
       ]
     },
     {
@@ -8927,6 +8924,7 @@
       "l": "https://i.imgur.com/U62q2eM.png",
       "r": "720p",
       "u": [
+        "https://video.juntostvchile.cl:8879/hls/web-jntv.m3u8",
         "http://45.70.201.81:8000/play/a019/index.m3u8"
       ]
     },
@@ -9515,8 +9513,7 @@
       "l": "https://i.imgur.com/nTVJcFA.png",
       "r": "720p",
       "u": [
-        "https://v2.tustreaming.cl/unetev/index.m3u8",
-        "https://streaming.purum.cl/ritoquetv/index.m3u8"
+        "https://v2.tustreaming.cl/unetev/index.m3u8"
       ]
     },
     {
@@ -10101,8 +10098,7 @@
       "l": "https://i.imgur.com/4aHrD2l.jpeg",
       "r": "720p",
       "u": [
-        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8",
-        "https://live-evg8.tv360.bitel.com.pe/bitel/antenasurtv/playlist.m3u8"
+        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8"
       ]
     },
     {
@@ -10346,7 +10342,8 @@
       "r": "HD",
       "u": [
         "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8",
-        "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8"
+        "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8",
+        "https://canaletaplus.com:3922/live/cosmoslive.m3u8"
       ]
     },
     {
@@ -11180,7 +11177,8 @@
       "l": "https://i.imgur.com/AsdBQa3.png",
       "r": "720p",
       "u": [
-        "https://live-evg11.tv360.bitel.com.pe/bitel/turbomixSRT/playlist.m3u8"
+        "https://live-evg11.tv360.bitel.com.pe/bitel/turbomixSRT/playlist.m3u8",
+        "https://7.innovatestream.pe:19360/turbomixoficial/turbomixoficial.m3u8"
       ]
     },
     {
@@ -14892,7 +14890,8 @@
       "r": "720p",
       "u": [
         "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8",
-        "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8"
+        "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8",
+        "https://canaletaplus.com:3922/live/cosmoslive.m3u8"
       ]
     },
     {
@@ -15162,7 +15161,8 @@
       "l": "https://i.imgur.com/XwmUbfp.png",
       "r": "1080p",
       "u": [
-        "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8"
+        "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8",
+        "https://rds3gen.desdeparaguay.net/venusmedia/venusmedia/.m3u8"
       ]
     },
     {
@@ -15926,7 +15926,8 @@
       "l": "https://i.ibb.co/tLhcNTD/amigos-tv-chiquimula.png",
       "r": "480p",
       "u": [
-        "https://antmedia.cablevisionrobles.com:5443/LiveApp/streams/CqwAgRagMvBNYN8c1731608980342.m3u8"
+        "https://antmedia.cablevisionrobles.com:5443/LiveApp/streams/CqwAgRagMvBNYN8c1731608980342.m3u8",
+        "http://45.166.93.156:9999/play/a0j2/index.m3u8"
       ]
     },
     {
