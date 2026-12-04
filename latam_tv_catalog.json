@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-04 09:01",
+  "version": "2026-12-04 18:56",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -574,6 +574,7 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Canal_1_Colombia_logo_2017.svg/512px-Canal_1_Colombia_logo_2017.svg.png",
       "r": "1080p",
       "u": [
+        "http://190.109.2.92:8000/play/a010/index.m3u8",
         "http://38.134.250.110:8000/play/a014/index.m3u8"
       ]
     },
@@ -749,6 +750,7 @@
       "r": "1080p",
       "ref": "https://player.instantvideocloud.net/",
       "u": [
+        "http://138.121.15.230:9002/TELEANTIOQUIA/index.m3u8",
         "http://181.78.23.26:45000/play/a033",
         "http://190.61.42.218:9000/play/a06g/index.m3u8"
       ]
@@ -4681,6 +4683,7 @@
       "l": "https://cloudfront-us-east-1.images.arcpublishing.com/gruponacion/2XI5OC6MQZFXXBDGMRRDOZSL2Q.jpg",
       "r": "HD",
       "u": [
+        "http://190.109.2.92:8000/play/a010/index.m3u8",
         "http://38.134.250.110:8000/play/a014/index.m3u8"
       ]
     },
@@ -8912,8 +8915,7 @@
       "l": "https://rhk91h.infiniteuploads.cloud/2025/08/Logo-ITV-Patagonia.jpg",
       "r": "720p",
       "u": [
-        "https://redirector.dps.live/hls/itv/playlist.m3u8",
-        "https://unlimited1-us.dps.live/itv/itv.smil/playlist.m3u8"
+        "https://redirector.dps.live/hls/itv/playlist.m3u8"
       ]
     },
     {
@@ -9513,7 +9515,8 @@
       "l": "https://i.imgur.com/nTVJcFA.png",
       "r": "720p",
       "u": [
-        "https://v2.tustreaming.cl/unetev/index.m3u8"
+        "https://v2.tustreaming.cl/unetev/index.m3u8",
+        "https://streaming.purum.cl/ritoquetv/index.m3u8"
       ]
     },
     {
@@ -10098,7 +10101,8 @@
       "l": "https://i.imgur.com/4aHrD2l.jpeg",
       "r": "720p",
       "u": [
-        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8"
+        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8",
+        "https://live-evg8.tv360.bitel.com.pe/bitel/antenasurtv/playlist.m3u8"
       ]
     },
     {
@@ -11998,8 +12002,7 @@
       "l": "https://blogger.googleusercontent.com/img/a/AVvXsEgao1fVZ7tV_ExJErlM5JsI8Rxv5TXJSU7ZE6p-g_qSXOiRKrAjCmX650Aw1PYv6cPqML3eKDQGZ_Z5BPYpeLwwAbZay3g4mpTVBW9Xs5D9nEVPD1i9xfOKQsRCFrOJhBgRt9L9yhfLimbu7S4Ozio2tiZ5uc45lRtyS6RjMpI-Ts1n2m_THG8K19R4STns=w800",
       "r": "720p",
       "u": [
-        "https://streamtv.intervenhosting.net:3228/live/abejalestvlive.m3u8",
-        "https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8"
+        "https://streamtv.intervenhosting.net:3228/live/abejalestvlive.m3u8"
       ]
     },
     {
@@ -15161,8 +15164,7 @@
       "l": "https://i.imgur.com/XwmUbfp.png",
       "r": "1080p",
       "u": [
-        "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8",
-        "https://rds3gen.desdeparaguay.net/venusmedia/venusmedia/.m3u8"
+        "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8"
       ]
     },
     {
