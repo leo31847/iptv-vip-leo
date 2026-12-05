@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-04 18:56",
+  "version": "2026-12-05 02:22",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -452,8 +452,7 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Space_2020_logo.svg/512px-Space_2020_logo.svg.png",
       "r": "1080p",
       "u": [
-        "http://45.186.106.207:8000/play/a00b/index.m3u8",
-        "http://45.171.64.30:6060/play/a04n/index.m3u8"
+        "http://45.186.106.207:8000/play/a00b/index.m3u8"
       ]
     },
     {
@@ -574,7 +573,6 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Canal_1_Colombia_logo_2017.svg/512px-Canal_1_Colombia_logo_2017.svg.png",
       "r": "1080p",
       "u": [
-        "http://190.109.2.92:8000/play/a010/index.m3u8",
         "http://38.134.250.110:8000/play/a014/index.m3u8"
       ]
     },
@@ -4683,7 +4681,6 @@
       "l": "https://cloudfront-us-east-1.images.arcpublishing.com/gruponacion/2XI5OC6MQZFXXBDGMRRDOZSL2Q.jpg",
       "r": "HD",
       "u": [
-        "http://190.109.2.92:8000/play/a010/index.m3u8",
         "http://38.134.250.110:8000/play/a014/index.m3u8"
       ]
     },
@@ -5260,7 +5257,6 @@
       "l": "https://i.imgur.com/BYsyNHZ.jpg",
       "r": "720p",
       "u": [
-        "https://stream2.micanal2.tv/hls/canal2.m3u8",
         "http://131.221.41.94/hls/canal2.m3u8"
       ]
     },
@@ -6764,7 +6760,8 @@
       "l": "https://i.imgur.com/mSn7ACs.png",
       "r": "HD",
       "u": [
-        "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8"
+        "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8",
+        "http://www.coninfo.net:1935/tvcinco/live1/chunklist_dl.m3u8?null=0"
       ]
     },
     {
@@ -8915,7 +8912,8 @@
       "l": "https://rhk91h.infiniteuploads.cloud/2025/08/Logo-ITV-Patagonia.jpg",
       "r": "720p",
       "u": [
-        "https://redirector.dps.live/hls/itv/playlist.m3u8"
+        "https://redirector.dps.live/hls/itv/playlist.m3u8",
+        "https://unlimited1-us.dps.live/itv/itv.smil/playlist.m3u8"
       ]
     },
     {
@@ -9072,7 +9070,8 @@
       "l": "https://i.imgur.com/c1ME00r.png",
       "r": "1080p",
       "u": [
-        "http://15.204.196.147:22880/MEGA2-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8"
+        "http://15.204.196.147:22880/MEGA2-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8",
+        "http://186.33.57.100:8000/play/a2q5/index.m3u8"
       ]
     },
     {
@@ -10067,7 +10066,8 @@
       "l": "https://i.imgur.com/22ebHAX.jpeg",
       "r": "720p",
       "u": [
-        "https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8"
+        "https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8",
+        "https://videoserver.tmcreativos.com:19360/amazonicatv/amazonicatv.m3u8"
       ]
     },
     {
@@ -12057,7 +12057,8 @@
       "l": "https://i.imgur.com/ew44KOZ.png",
       "r": "1080p",
       "u": [
-        "https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8"
+        "https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8",
+        "https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8"
       ],
       "ref": "https://canalc.vercel.app"
     },
@@ -13586,8 +13587,7 @@
       "l": "https://www.vivalivetv.com/public/files/shows/0/1/2951-294x165-FFFFFF.jpg",
       "r": "720p",
       "u": [
-        "https://vdopanel.jlahozconsulting.com:3303/live/makinalive.m3u8",
-        "https://vdopanel.jlahozconsulting.com/p/3303/live/makinalive.m3u8"
+        "https://vdopanel.jlahozconsulting.com:3303/live/makinalive.m3u8"
       ],
       "n24": 1
     },
@@ -15164,7 +15164,8 @@
       "l": "https://i.imgur.com/XwmUbfp.png",
       "r": "1080p",
       "u": [
-        "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8"
+        "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8",
+        "https://rds3gen.desdeparaguay.net/venusmedia/venusmedia/.m3u8"
       ]
     },
     {
@@ -15374,7 +15375,7 @@
       "l": "https://i.imgur.com/WGkMt2j.png",
       "r": "360p",
       "u": [
-        "http://streamer1.streamhost.org:1935/salive/GMIredadvenirm/playlist.m3u8"
+        "http://186.33.57.100:8000/play/a2q0/index.m3u8"
       ],
       "n24": 1
     },
@@ -15488,8 +15489,7 @@
       "l": "https://unifranz.edu.bo/wp-content/themes/unifranz-web/public/images/logos/logo-light-min.442cee.svg",
       "r": "720p",
       "u": [
-        "https://edge.enhdtv.com/8192/index.m3u8",
-        "https://live.enhdtv.com:8081/8192/index.m3u8"
+        "https://edge.enhdtv.com/8192/index.m3u8"
       ]
     },
     {
@@ -16446,7 +16446,6 @@
       "l": "https://i.imgur.com/4EbHIvf.png",
       "r": "1080p",
       "u": [
-        "https://viewhn.com/jbn_live/enlace/playlist.m3u8",
         "https://tv.webmedialive.com/jbn_live/enlace/playlist.m3u8",
         "https://us-mia1-p-e-ml19.cdn.vcstrm.com/jbn_live/enlace/playlist.m3u8"
       ]
