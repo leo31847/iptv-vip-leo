@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-05 02:22",
+  "version": "2026-12-05 13:05",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -344,8 +344,7 @@
       "r": "1080p",
       "u": [
         "http://138.121.15.230:9002/TELENOVELAS/index.m3u8",
-        "http://190.61.42.218:9000/play/a00k/index.m3u8",
-        "http://181.78.211.244:8005/play/a09n"
+        "http://190.61.42.218:9000/play/a00k/index.m3u8"
       ]
     },
     {
@@ -573,6 +572,7 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Canal_1_Colombia_logo_2017.svg/512px-Canal_1_Colombia_logo_2017.svg.png",
       "r": "1080p",
       "u": [
+        "http://190.109.2.92:8000/play/a010/index.m3u8",
         "http://38.134.250.110:8000/play/a014/index.m3u8"
       ]
     },
@@ -958,8 +958,7 @@
       "l": "",
       "r": "1080p",
       "u": [
-        "http://181.78.23.26:45000/play/a050",
-        "http://181.78.211.244:8005/play/a06w/index.m3u8"
+        "http://181.78.23.26:45000/play/a050"
       ]
     },
     {
@@ -4681,6 +4680,7 @@
       "l": "https://cloudfront-us-east-1.images.arcpublishing.com/gruponacion/2XI5OC6MQZFXXBDGMRRDOZSL2Q.jpg",
       "r": "HD",
       "u": [
+        "http://190.109.2.92:8000/play/a010/index.m3u8",
         "http://38.134.250.110:8000/play/a014/index.m3u8"
       ]
     },
@@ -6761,7 +6761,8 @@
       "r": "HD",
       "u": [
         "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8",
-        "http://www.coninfo.net:1935/tvcinco/live1/chunklist_dl.m3u8?null=0"
+        "http://www.coninfo.net:1935/tvcinco/live1/chunklist_dl.m3u8?null=0",
+        "http://www.coninfo.net:1935/tvcinco/live2/playlist.m3u8"
       ]
     },
     {
@@ -10403,7 +10404,6 @@
       "l": "https://i.imgur.com/crttwAR.png",
       "r": "HD",
       "u": [
-        "https://tv2.bitstreaming.net:3539/live/deltanetlive.m3u8",
         "https://st.deltaboliviainstitucion.org:3778/hybrid/play.m3u8"
       ]
     },
@@ -15231,7 +15231,6 @@
       "l": "https://i.imgur.com/FcciYMD.png",
       "r": "HD",
       "u": [
-        "https://tv2.bitstreaming.net:3539/live/deltanetlive.m3u8",
         "https://st.deltaboliviainstitucion.org:3778/hybrid/play.m3u8"
       ]
     },
@@ -15489,7 +15488,8 @@
       "l": "https://unifranz.edu.bo/wp-content/themes/unifranz-web/public/images/logos/logo-light-min.442cee.svg",
       "r": "720p",
       "u": [
-        "https://edge.enhdtv.com/8192/index.m3u8"
+        "https://edge.enhdtv.com/8192/index.m3u8",
+        "https://live.enhdtv.com:8081/8192/index.m3u8"
       ]
     },
     {
@@ -16447,7 +16447,8 @@
       "r": "1080p",
       "u": [
         "https://tv.webmedialive.com/jbn_live/enlace/playlist.m3u8",
-        "https://us-mia1-p-e-ml19.cdn.vcstrm.com/jbn_live/enlace/playlist.m3u8"
+        "https://us-mia1-p-e-ml19.cdn.vcstrm.com/jbn_live/enlace/playlist.m3u8",
+        "https://viewhn.com/jbn_live/enlace/playlist.m3u8"
       ]
     },
     {
