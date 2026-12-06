@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-05 21:53",
+  "version": "2026-12-06 03:05",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -4731,8 +4731,7 @@
       "l": "https://i.imgur.com/0DZB3eB.png",
       "r": "1080p",
       "u": [
-        "https://5eac7b031d945.streamlock.net/COLOSAL/COLOSAL/playlist.m3u8",
-        "http://tv.ticosmedia.com:1935/COLOSAL/COLOSAL/playlist.m3u8"
+        "https://5eac7b031d945.streamlock.net/COLOSAL/COLOSAL/playlist.m3u8"
       ]
     },
     {
@@ -12060,7 +12059,8 @@
       "l": "https://i.imgur.com/ew44KOZ.png",
       "r": "1080p",
       "u": [
-        "https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8"
+        "https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8",
+        "https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8"
       ],
       "ref": "https://canalc.vercel.app"
     },
