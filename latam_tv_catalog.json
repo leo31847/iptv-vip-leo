@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08 04:59",
+  "version": "2026-12-08 17:54",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -226,7 +226,8 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/ESPN2_logo.svg/512px-ESPN2_logo.svg.png",
       "r": "1080p",
       "u": [
-        "http://181.78.23.26:45000/play/a00m"
+        "http://181.78.23.26:45000/play/a00m",
+        "http://200.115.96.61:9090/play/a035/index.m3u8"
       ]
     },
     {
@@ -237,7 +238,8 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/512px-ESPN_wordmark.svg.png",
       "r": "1080p",
       "u": [
-        "http://181.78.23.26:45000/play/a01i"
+        "http://181.78.23.26:45000/play/a01i",
+        "http://200.115.96.61:9090/play/a034/index.m3u8"
       ]
     },
     {
@@ -307,7 +309,8 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Discovery_Channel_2019.svg/512px-Discovery_Channel_2019.svg.png",
       "r": "1080p",
       "u": [
-        "http://45.186.106.207:8000/play/a01p/index.m3u8"
+        "http://45.186.106.207:8000/play/a01p/index.m3u8",
+        "http://200.115.96.61:9090/play/a030/index.m3u8"
       ]
     },
     {
@@ -6763,7 +6766,8 @@
       "l": "https://i.imgur.com/mSn7ACs.png",
       "r": "HD",
       "u": [
-        "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8"
+        "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8",
+        "http://www.coninfo.net:1935/tvcinco/live1/chunklist_dl.m3u8?null=0"
       ]
     },
     {
@@ -9425,8 +9429,7 @@
       "l": "https://stream-tools.zenomedia.com/content/stations/883465cc-a2ee-418a-972d-2c937707687d/image/?keep=w&lu=1775615385000&resize=350x350",
       "r": "1080p",
       "u": [
-        "https://trun.suyaitv.cl/memfs/d0835165-7fb4-4982-8336-84a7f4522908.m3u8",
-        "https://cl-2.backend.energeek.cl/RadioSuyai-Neo/index.m3u8"
+        "https://trun.suyaitv.cl/memfs/d0835165-7fb4-4982-8336-84a7f4522908.m3u8"
       ]
     },
     {
@@ -10066,8 +10069,7 @@
       "l": "https://i.imgur.com/22ebHAX.jpeg",
       "r": "720p",
       "u": [
-        "https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8",
-        "https://videoserver.tmcreativos.com:19360/amazonicatv/amazonicatv.m3u8"
+        "https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8"
       ]
     },
     {
@@ -10102,7 +10104,8 @@
       "l": "https://i.imgur.com/4aHrD2l.jpeg",
       "r": "720p",
       "u": [
-        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8"
+        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8",
+        "https://live-evg8.tv360.bitel.com.pe/bitel/antenasurtv/playlist.m3u8"
       ]
     },
     {
@@ -13590,8 +13593,7 @@
       "l": "https://www.vivalivetv.com/public/files/shows/0/1/2951-294x165-FFFFFF.jpg",
       "r": "720p",
       "u": [
-        "https://vdopanel.jlahozconsulting.com:3303/live/makinalive.m3u8",
-        "https://vdopanel.jlahozconsulting.com/p/3303/live/makinalive.m3u8"
+        "https://vdopanel.jlahozconsulting.com:3303/live/makinalive.m3u8"
       ],
       "n24": 1
     },
@@ -15168,7 +15170,8 @@
       "l": "https://i.imgur.com/XwmUbfp.png",
       "r": "1080p",
       "u": [
-        "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8"
+        "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8",
+        "https://rds3gen.desdeparaguay.net/venusmedia/venusmedia/.m3u8"
       ]
     },
     {
@@ -17106,7 +17109,8 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/History_Logo.svg/512px-History_Logo.svg.png",
       "r": "1080p",
       "u": [
-        "http://45.186.106.207:8000/play/a01r/index.m3u8"
+        "http://45.186.106.207:8000/play/a01r/index.m3u8",
+        "http://200.115.96.61:9090/play/a01t/index.m3u8"
       ]
     },
     {
