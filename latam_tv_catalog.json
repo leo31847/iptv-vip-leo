@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-09 03:31",
+  "version": "2026-12-09 17:45",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -635,7 +635,6 @@
       "l": "",
       "r": "1080p",
       "u": [
-        "https://streaming.onnethn.com/CARACOL_INTERNACIONAL/playlist.m3u8",
         "http://45.5.117.57:8200/play/a0e9/index.m3u8",
         "http://45.238.141.222:8000/play/a0oo/index.m3u8"
       ]
@@ -683,7 +682,6 @@
       "r": "1080p",
       "u": [
         "http://181.78.23.26:45000/play/a01u",
-        "https://streaming.onnethn.com/RCN_NOVELAS/playlist.m3u8",
         "https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8"
       ]
     },
@@ -4306,8 +4304,7 @@
       "l": "https://i.imgur.com/cZWoJWD.png",
       "r": "720p",
       "u": [
-        "http://190.61.42.218:9000/play/a01q/index.m3u8",
-        "https://streaming.onnethn.com/CINEMAX/playlist.m3u8"
+        "http://190.61.42.218:9000/play/a01q/index.m3u8"
       ]
     },
     {
@@ -4386,7 +4383,7 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
       "r": "1080p",
       "u": [
-        "https://streaming.onnethn.com/HBO/playlist.m3u8"
+        "http://45.186.106.207:8000/play/a07m/index.m3u8"
       ],
       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18"
     },
@@ -7493,7 +7490,8 @@
       "r": "HD",
       "u": [
         "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8",
-        "https://canaletaplus.com:3922/live/cosmoslive.m3u8"
+        "https://canaletaplus.com:3922/live/cosmoslive.m3u8",
+        "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8"
       ]
     },
     {
@@ -7505,7 +7503,8 @@
       "r": "HD",
       "u": [
         "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8",
-        "https://canaletaplus.com:3922/live/cosmoslive.m3u8"
+        "https://canaletaplus.com:3922/live/cosmoslive.m3u8",
+        "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8"
       ]
     },
     {
@@ -9517,8 +9516,7 @@
       "l": "https://i.imgur.com/nTVJcFA.png",
       "r": "720p",
       "u": [
-        "https://v2.tustreaming.cl/unetev/index.m3u8",
-        "https://streaming.purum.cl/ritoquetv/index.m3u8"
+        "https://v2.tustreaming.cl/unetev/index.m3u8"
       ]
     },
     {
@@ -10351,7 +10349,8 @@
       "r": "HD",
       "u": [
         "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8",
-        "https://canaletaplus.com:3922/live/cosmoslive.m3u8"
+        "https://canaletaplus.com:3922/live/cosmoslive.m3u8",
+        "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8"
       ]
     },
     {
@@ -10586,6 +10585,7 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/LaTele_Per%C3%BA_2018_Logo.png/960px-LaTele_Per%C3%BA_2018_Logo.png",
       "r": "1080p",
       "u": [
+        "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion",
         "http://190.93.224.42/LA-TELE/index.m3u8"
       ]
     },
@@ -14900,7 +14900,8 @@
       "r": "720p",
       "u": [
         "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8",
-        "https://canaletaplus.com:3922/live/cosmoslive.m3u8"
+        "https://canaletaplus.com:3922/live/cosmoslive.m3u8",
+        "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8"
       ]
     },
     {
