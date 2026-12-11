@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-10 07:32",
+  "version": "2026-12-11 01:18",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -578,6 +578,7 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Canal_1_Colombia_logo_2017.svg/512px-Canal_1_Colombia_logo_2017.svg.png",
       "r": "1080p",
       "u": [
+        "http://190.109.2.92:8000/play/a010/index.m3u8",
         "http://38.134.250.110:8000/play/a014/index.m3u8"
       ]
     },
@@ -4686,6 +4687,7 @@
       "l": "https://cloudfront-us-east-1.images.arcpublishing.com/gruponacion/2XI5OC6MQZFXXBDGMRRDOZSL2Q.jpg",
       "r": "HD",
       "u": [
+        "http://190.109.2.92:8000/play/a010/index.m3u8",
         "http://38.134.250.110:8000/play/a014/index.m3u8"
       ]
     },
@@ -5355,7 +5357,8 @@
       "l": "https://i.imgur.com/LNl2o9q.jpg",
       "r": "480p",
       "u": [
-        "https://video.ejeserver.com/live/cncsantander.m3u8"
+        "https://video.ejeserver.com/live/cncsantander.m3u8",
+        "https://movil.ejeserver.com/live/cncsantander.m3u8"
       ]
     },
     {
@@ -7490,7 +7493,8 @@
       "r": "HD",
       "u": [
         "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8",
-        "https://canaletaplus.com:3922/live/cosmoslive.m3u8"
+        "https://canaletaplus.com:3922/live/cosmoslive.m3u8",
+        "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8"
       ]
     },
     {
@@ -7502,7 +7506,8 @@
       "r": "HD",
       "u": [
         "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8",
-        "https://canaletaplus.com:3922/live/cosmoslive.m3u8"
+        "https://canaletaplus.com:3922/live/cosmoslive.m3u8",
+        "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8"
       ]
     },
     {
@@ -10102,7 +10107,8 @@
       "l": "https://i.imgur.com/4aHrD2l.jpeg",
       "r": "720p",
       "u": [
-        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8"
+        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8",
+        "https://live-evg8.tv360.bitel.com.pe/bitel/antenasurtv/playlist.m3u8"
       ]
     },
     {
@@ -10288,7 +10294,8 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Identidad_Peruana_ipe_2020.png/960px-Identidad_Peruana_ipe_2020.png",
       "r": "720p",
       "u": [
-        "http://190.93.224.42/IPE/index.m3u8"
+        "http://190.93.224.42/IPE/index.m3u8",
+        "http://187.102.210.46/IPE/index.m3u8"
       ]
     },
     {
@@ -10347,7 +10354,8 @@
       "r": "HD",
       "u": [
         "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8",
-        "https://canaletaplus.com:3922/live/cosmoslive.m3u8"
+        "https://canaletaplus.com:3922/live/cosmoslive.m3u8",
+        "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8"
       ]
     },
     {
@@ -10403,7 +10411,6 @@
       "l": "https://i.imgur.com/crttwAR.png",
       "r": "HD",
       "u": [
-        "https://st.deltaboliviainstitucion.org:3778/hybrid/play.m3u8",
         "https://tv2.bitstreaming.net:3539/live/deltanetlive.m3u8"
       ]
     },
@@ -10548,7 +10555,8 @@
       "l": "https://i.imgur.com/cgHjg1e.png",
       "r": "720p",
       "u": [
-        "https://iptv-pe-x-7-g3s-video.egostreaming.pe/karibenatv_685a-pe-a5676-584412/index.fmp4.m3u8"
+        "https://iptv-pe-x-7-g3s-video.egostreaming.pe/karibenatv_685a-pe-a5676-584412/index.fmp4.m3u8",
+        "http://187.102.210.46/KARIBENA/index.m3u8"
       ]
     },
     {
@@ -10582,7 +10590,6 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/LaTele_Per%C3%BA_2018_Logo.png/960px-LaTele_Per%C3%BA_2018_Logo.png",
       "r": "1080p",
       "u": [
-        "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion",
         "http://190.93.224.42/LA-TELE/index.m3u8"
       ]
     },
@@ -10617,8 +10624,7 @@
       "l": "https://assets.rudo.video/assets/latina/live/logoApi_4b43aad719f5bbf7aa2813c2199e6e3e1755620584.png",
       "r": "1080p",
       "u": [
-        "https://dai.google.com/linear/hls/event/oYQGDqEGTmGdHE_fz9oLlg/master.m3u8",
-        "https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latinanoticias/latinanoticias.smil/playlist.m3u8"
+        "https://dai.google.com/linear/hls/event/oYQGDqEGTmGdHE_fz9oLlg/master.m3u8"
       ]
     },
     {
@@ -10777,7 +10783,7 @@
       "l": "https://i.imgur.com/gbjdiLW.jpeg",
       "r": "720p",
       "u": [
-        "https://live-evg5.tv360.bitel.com.pe/bitel/onda/playlist.m3u8"
+        "https://v4.tustreaming.cl:2020/hls/ondatv/ondatv.m3u8"
       ]
     },
     {
@@ -10923,8 +10929,7 @@
       "l": "https://i.imgur.com/BYcxI03.png",
       "r": "720p",
       "u": [
-        "https://tv.sistemasandinos.org/rumbatv/video.m3u8",
-        "https://live-evg7.tv360.bitel.com.pe/bitel/rumba/playlist.m3u8"
+        "https://tv.sistemasandinos.org/rumbatv/video.m3u8"
       ]
     },
     {
@@ -11585,7 +11590,7 @@
       "l": "https://i.imgur.com/TIH3zlP.png",
       "r": "1080p",
       "u": [
-        "https://tv.wracanal10.com:3025/live/elsoltvlive.m3u8"
+        "https://streamtv.wnetwork.app/elsolnetworktv.m3u8"
       ]
     },
     {
@@ -14897,7 +14902,8 @@
       "r": "720p",
       "u": [
         "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8",
-        "https://canaletaplus.com:3922/live/cosmoslive.m3u8"
+        "https://canaletaplus.com:3922/live/cosmoslive.m3u8",
+        "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8"
       ]
     },
     {
@@ -15233,7 +15239,6 @@
       "l": "https://i.imgur.com/FcciYMD.png",
       "r": "HD",
       "u": [
-        "https://st.deltaboliviainstitucion.org:3778/hybrid/play.m3u8",
         "https://tv2.bitstreaming.net:3539/live/deltanetlive.m3u8"
       ]
     },
