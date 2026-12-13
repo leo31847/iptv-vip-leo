@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-12 09:19",
+  "version": "2026-12-13 01:59",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -4675,7 +4675,8 @@
       "l": "https://i.imgur.com/a/BRb8AVL.png",
       "r": "720p",
       "u": [
-        "https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8"
+        "https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8",
+        "https://acceso.mediosdecostarica.com:3873/live/bestclasicostvlive.m3u8"
       ],
       "n24": 1
     },
@@ -10107,7 +10108,8 @@
       "l": "https://i.imgur.com/4aHrD2l.jpeg",
       "r": "720p",
       "u": [
-        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8"
+        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8",
+        "https://live-evg8.tv360.bitel.com.pe/bitel/antenasurtv/playlist.m3u8"
       ]
     },
     {
@@ -10269,8 +10271,7 @@
       "l": "https://i.imgur.com/Kfdkm06.png",
       "r": "720p",
       "u": [
-        "https://play.agenciastreaming.com:8081/tvwanka/tracks-v1/index.fmp4.m3u8",
-        "https://live-evg11.tv360.bitel.com.pe/bitel/tvwanka/playlist.m3u8"
+        "https://play.agenciastreaming.com:8081/tvwanka/tracks-v1/index.fmp4.m3u8"
       ]
     },
     {
@@ -10410,7 +10411,8 @@
       "l": "https://i.imgur.com/crttwAR.png",
       "r": "HD",
       "u": [
-        "https://tv2.bitstreaming.net:3539/live/deltanetlive.m3u8"
+        "https://tv2.bitstreaming.net:3539/live/deltanetlive.m3u8",
+        "https://st.deltaboliviainstitucion.org:3778/hybrid/play.m3u8"
       ]
     },
     {
@@ -12288,6 +12290,7 @@
       "l": "https://i.imgur.com/AJIN8Dc.png",
       "r": "720p",
       "u": [
+        "https://cdnbarinas.tvzamora.com/showven/index.m3u8",
         "http://200.59.191.177:8000/play/a0lf/index.m3u8"
       ]
     },
@@ -15172,7 +15175,8 @@
       "l": "https://i.imgur.com/XwmUbfp.png",
       "r": "1080p",
       "u": [
-        "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8"
+        "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8",
+        "https://rds3gen.desdeparaguay.net/venusmedia/venusmedia/.m3u8"
       ]
     },
     {
@@ -15238,7 +15242,8 @@
       "l": "https://i.imgur.com/FcciYMD.png",
       "r": "HD",
       "u": [
-        "https://tv2.bitstreaming.net:3539/live/deltanetlive.m3u8"
+        "https://tv2.bitstreaming.net:3539/live/deltanetlive.m3u8",
+        "https://st.deltaboliviainstitucion.org:3778/hybrid/play.m3u8"
       ]
     },
     {
