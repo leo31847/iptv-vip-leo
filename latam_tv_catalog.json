@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-13 01:59",
+  "version": "2026-12-13 15:45",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -10271,7 +10271,8 @@
       "l": "https://i.imgur.com/Kfdkm06.png",
       "r": "720p",
       "u": [
-        "https://play.agenciastreaming.com:8081/tvwanka/tracks-v1/index.fmp4.m3u8"
+        "https://play.agenciastreaming.com:8081/tvwanka/tracks-v1/index.fmp4.m3u8",
+        "https://live-evg11.tv360.bitel.com.pe/bitel/tvwanka/playlist.m3u8"
       ]
     },
     {
@@ -10317,8 +10318,7 @@
       "l": "https://i.imgur.com/42aE0nm.jpeg",
       "r": "720p",
       "u": [
-        "https://live-evg7.tv360.bitel.com.pe/bitel/casmatvSRT-TRA/playlist.m3u8",
-        "https://micanal.ovh/livestreams/349.MH2YEGDCHBVR.m3u8"
+        "https://live-evg7.tv360.bitel.com.pe/bitel/casmatvSRT-TRA/playlist.m3u8"
       ]
     },
     {
@@ -12012,7 +12012,8 @@
       "l": "https://blogger.googleusercontent.com/img/a/AVvXsEgao1fVZ7tV_ExJErlM5JsI8Rxv5TXJSU7ZE6p-g_qSXOiRKrAjCmX650Aw1PYv6cPqML3eKDQGZ_Z5BPYpeLwwAbZay3g4mpTVBW9Xs5D9nEVPD1i9xfOKQsRCFrOJhBgRt9L9yhfLimbu7S4Ozio2tiZ5uc45lRtyS6RjMpI-Ts1n2m_THG8K19R4STns=w800",
       "r": "720p",
       "u": [
-        "https://streamtv.intervenhosting.net:3228/live/abejalestvlive.m3u8"
+        "https://streamtv.intervenhosting.net:3228/live/abejalestvlive.m3u8",
+        "https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8"
       ]
     },
     {
