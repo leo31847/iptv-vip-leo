@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-13 15:45",
+  "version": "2026-12-14 06:17",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -4675,8 +4675,7 @@
       "l": "https://i.imgur.com/a/BRb8AVL.png",
       "r": "720p",
       "u": [
-        "https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8",
-        "https://acceso.mediosdecostarica.com:3873/live/bestclasicostvlive.m3u8"
+        "https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8"
       ],
       "n24": 1
     },
@@ -10108,8 +10107,7 @@
       "l": "https://i.imgur.com/4aHrD2l.jpeg",
       "r": "720p",
       "u": [
-        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8",
-        "https://live-evg8.tv360.bitel.com.pe/bitel/antenasurtv/playlist.m3u8"
+        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8"
       ]
     },
     {
@@ -10318,7 +10316,8 @@
       "l": "https://i.imgur.com/42aE0nm.jpeg",
       "r": "720p",
       "u": [
-        "https://live-evg7.tv360.bitel.com.pe/bitel/casmatvSRT-TRA/playlist.m3u8"
+        "https://live-evg7.tv360.bitel.com.pe/bitel/casmatvSRT-TRA/playlist.m3u8",
+        "https://micanal.ovh/livestreams/349.MH2YEGDCHBVR.m3u8"
       ]
     },
     {
@@ -10739,7 +10738,6 @@
       "l": "https://i.imgur.com/Y9k9XSO.png",
       "r": "720p",
       "u": [
-        "https://oneplay.iptvperu.tv:1936/static/nativa1.stream/chunks.m3u8",
         "http://187.102.210.46/NATIVATV/index.m3u8"
       ]
     },
