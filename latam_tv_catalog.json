@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-14 06:17",
+  "version": "2026-12-15 04:47",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -931,7 +931,7 @@
       "l": "",
       "r": "1080p",
       "u": [
-        "http://181.78.23.26:45000/play/a051"
+        "http://181.78.211.244:8005/play/a06z/index.m3u8"
       ]
     },
     {
@@ -964,7 +964,6 @@
       "l": "",
       "r": "1080p",
       "u": [
-        "http://181.78.23.26:45000/play/a050",
         "http://181.78.211.244:8005/play/a06w/index.m3u8"
       ]
     },
@@ -987,7 +986,6 @@
       "l": "",
       "r": "1080p",
       "u": [
-        "http://181.78.23.26:45000/play/a04s",
         "http://190.124.20.69/TeleNostalgia/index.m3u8",
         "http://38.134.250.110:8000/play/a01q/index.m3u8"
       ]
@@ -4893,8 +4891,7 @@
       "l": "https://lossantostv.com/logolstv.png",
       "r": "1080i",
       "u": [
-        "https://tiquiciatv.com/hls/lstv.m3u8",
-        "https://lstv.duckdns.org:449/hls/lstv.m3u8"
+        "https://tiquiciatv.com/hls/lstv.m3u8"
       ],
       "ref": "https://lossantostv.com"
     },
@@ -5021,7 +5018,6 @@
       "l": "https://i.imgur.com/5Rc8mA5.png",
       "r": "720p",
       "u": [
-        "https://acceso.mediosdecostarica.com:3192/hybrid/play.m3u8",
         "https://s.emisoras.tv:8081/telemas/index.m3u8"
       ],
       "n24": 1
@@ -5357,8 +5353,7 @@
       "l": "https://i.imgur.com/LNl2o9q.jpg",
       "r": "480p",
       "u": [
-        "https://video.ejeserver.com/live/cncsantander.m3u8",
-        "https://movil.ejeserver.com/live/cncsantander.m3u8"
+        "https://video.ejeserver.com/live/cncsantander.m3u8"
       ]
     },
     {
@@ -8759,7 +8754,6 @@
       "l": "https://cdn.energeek.cl/logos/EG-Fan-2025_pfp.png",
       "r": "720p",
       "u": [
-        "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=TDTCh4nnelsES",
         "https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsES",
         "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=IPTVgh26"
       ]
@@ -12010,7 +12004,6 @@
       "l": "https://blogger.googleusercontent.com/img/a/AVvXsEgao1fVZ7tV_ExJErlM5JsI8Rxv5TXJSU7ZE6p-g_qSXOiRKrAjCmX650Aw1PYv6cPqML3eKDQGZ_Z5BPYpeLwwAbZay3g4mpTVBW9Xs5D9nEVPD1i9xfOKQsRCFrOJhBgRt9L9yhfLimbu7S4Ozio2tiZ5uc45lRtyS6RjMpI-Ts1n2m_THG8K19R4STns=w800",
       "r": "720p",
       "u": [
-        "https://streamtv.intervenhosting.net:3228/live/abejalestvlive.m3u8",
         "https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8"
       ]
     },
@@ -16625,7 +16618,6 @@
       "l": "https://i.imgur.com/eORs1yt.jpg",
       "r": "1080p",
       "u": [
-        "https://acceso.mediosdecostarica.com:3192/hybrid/play.m3u8",
         "https://s.emisoras.tv:8081/telemas/index.m3u8"
       ]
     },
