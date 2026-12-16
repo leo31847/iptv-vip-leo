@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-15 04:47",
+  "version": "2026-12-16 02:07",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -931,6 +931,7 @@
       "l": "",
       "r": "1080p",
       "u": [
+        "http://181.78.23.26:45000/play/a051",
         "http://181.78.211.244:8005/play/a06z/index.m3u8"
       ]
     },
@@ -964,6 +965,7 @@
       "l": "",
       "r": "1080p",
       "u": [
+        "http://181.78.23.26:45000/play/a050",
         "http://181.78.211.244:8005/play/a06w/index.m3u8"
       ]
     },
@@ -986,6 +988,7 @@
       "l": "",
       "r": "1080p",
       "u": [
+        "http://181.78.23.26:45000/play/a04s",
         "http://190.124.20.69/TeleNostalgia/index.m3u8",
         "http://38.134.250.110:8000/play/a01q/index.m3u8"
       ]
@@ -5018,7 +5021,8 @@
       "l": "https://i.imgur.com/5Rc8mA5.png",
       "r": "720p",
       "u": [
-        "https://s.emisoras.tv:8081/telemas/index.m3u8"
+        "https://s.emisoras.tv:8081/telemas/index.m3u8",
+        "https://acceso.mediosdecostarica.com:3192/hybrid/play.m3u8"
       ],
       "n24": 1
     },
@@ -5353,7 +5357,8 @@
       "l": "https://i.imgur.com/LNl2o9q.jpg",
       "r": "480p",
       "u": [
-        "https://video.ejeserver.com/live/cncsantander.m3u8"
+        "https://video.ejeserver.com/live/cncsantander.m3u8",
+        "https://movil.ejeserver.com/live/cncsantander.m3u8"
       ]
     },
     {
@@ -8755,7 +8760,8 @@
       "r": "720p",
       "u": [
         "https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsES",
-        "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=IPTVgh26"
+        "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=IPTVgh26",
+        "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=TDTCh4nnelsES"
       ]
     },
     {
@@ -10065,8 +10071,7 @@
       "l": "https://i.imgur.com/22ebHAX.jpeg",
       "r": "720p",
       "u": [
-        "https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8",
-        "https://videoserver.tmcreativos.com:19360/amazonicatv/amazonicatv.m3u8"
+        "https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8"
       ]
     },
     {
@@ -10101,7 +10106,8 @@
       "l": "https://i.imgur.com/4aHrD2l.jpeg",
       "r": "720p",
       "u": [
-        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8"
+        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8",
+        "https://live-evg8.tv360.bitel.com.pe/bitel/antenasurtv/playlist.m3u8"
       ]
     },
     {
@@ -11170,7 +11176,7 @@
       "l": "https://i.imgur.com/QrUYjOS.png",
       "r": "1080p",
       "u": [
-        "http://190.93.224.42/TRIVU-TV/index.m3u8"
+        "https://live-evg11.tv360.bitel.com.pe/bitel/trivutv/playlist.m3u8"
       ]
     },
     {
@@ -16618,7 +16624,8 @@
       "l": "https://i.imgur.com/eORs1yt.jpg",
       "r": "1080p",
       "u": [
-        "https://s.emisoras.tv:8081/telemas/index.m3u8"
+        "https://s.emisoras.tv:8081/telemas/index.m3u8",
+        "https://acceso.mediosdecostarica.com:3192/hybrid/play.m3u8"
       ]
     },
     {
