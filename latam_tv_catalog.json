@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-16 22:12",
+  "version": "2026-12-17 05:04",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -417,7 +417,8 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/TNT_Series_logo.png/512px-TNT_Series_logo.png",
       "r": "1080p",
       "u": [
-        "http://45.186.106.207:8000/play/a00c/index.m3u8"
+        "http://45.186.106.207:8000/play/a00c/index.m3u8",
+        "http://45.186.106.207:8000/play/a074/index.m3u8"
       ]
     },
     {
@@ -467,7 +468,8 @@
       "r": "1080p",
       "u": [
         "http://181.78.23.26:45000/play/a02z",
-        "http://45.186.106.207:8000/play/a01k/index.m3u8"
+        "http://45.186.106.207:8000/play/a01k/index.m3u8",
+        "http://45.186.106.207:8000/play/a01z/index.m3u8"
       ]
     },
     {
@@ -516,7 +518,8 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Studio_Universal_logo.png/512px-Studio_Universal_logo.png",
       "r": "1080p",
       "u": [
-        "http://45.186.106.207:8000/play/a02k/index.m3u8"
+        "http://45.186.106.207:8000/play/a02k/index.m3u8",
+        "http://45.186.106.207:8000/play/a07t/index.m3u8"
       ]
     },
     {
@@ -7722,8 +7725,7 @@
       "l": "https://i.imgur.com/EWmshtx.png",
       "r": "HD",
       "u": [
-        "https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8",
-        "https://unlimited1-us.dps.live/nettv/nettv.smil/nettv/livestream1/playlist.m3u8"
+        "https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8"
       ]
     },
     {
@@ -8757,7 +8759,6 @@
       "r": "720p",
       "u": [
         "https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsES",
-        "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=IPTVgh26",
         "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=TDTCh4nnelsES"
       ]
     },
@@ -10104,8 +10105,7 @@
       "l": "https://i.imgur.com/4aHrD2l.jpeg",
       "r": "720p",
       "u": [
-        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8",
-        "https://live-evg8.tv360.bitel.com.pe/bitel/antenasurtv/playlist.m3u8"
+        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8"
       ]
     },
     {
@@ -15172,7 +15172,6 @@
       "l": "https://i.imgur.com/XwmUbfp.png",
       "r": "1080p",
       "u": [
-        "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8",
         "https://rds3gen.desdeparaguay.net/venusmedia/venusmedia/.m3u8"
       ]
     },
@@ -16453,7 +16452,8 @@
       "l": "https://i.imgur.com/4EbHIvf.png",
       "r": "1080p",
       "u": [
-        "https://tv.webmedialive.com/jbn_live/enlace/playlist.m3u8"
+        "https://tv.webmedialive.com/jbn_live/enlace/playlist.m3u8",
+        "https://viewhn.com/jbn_live/enlace/playlist.m3u8"
       ]
     },
     {
