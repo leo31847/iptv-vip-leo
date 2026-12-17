@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-17 18:58",
+  "version": "2026-12-17 23:28",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -7668,7 +7668,8 @@
       "l": "https://i.imgur.com/7f7M7zl.png",
       "r": "720p",
       "u": [
-        "https://s.emisoras.tv:8081/metrotv/index.m3u8"
+        "https://s.emisoras.tv:8081/metrotv/index.m3u8",
+        "https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8"
       ]
     },
     {
@@ -10828,8 +10829,7 @@
       "l": "https://i.imgur.com/vBpxX4S.png",
       "r": "1080p",
       "u": [
-        "https://live-evg11.tv360.bitel.com.pe/bitel/pbo_abr/playlist.m3u8",
-        "http://190.93.224.42/PBO/index.m3u8"
+        "https://live-evg11.tv360.bitel.com.pe/bitel/pbo_abr/playlist.m3u8"
       ]
     },
     {
@@ -11008,7 +11008,7 @@
       "l": "https://i.imgur.com/oBz3CgE.png",
       "r": "1080p",
       "u": [
-        "http://190.93.224.42/RPP/index.m3u8"
+        "http://38.250.174.39:8199/play/a03y/index.m3u8"
       ]
     },
     {
@@ -12064,8 +12064,7 @@
       "l": "https://i.imgur.com/ew44KOZ.png",
       "r": "1080p",
       "u": [
-        "https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8",
-        "https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8"
+        "https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8"
       ],
       "ref": "https://canalc.vercel.app"
     },
@@ -15472,8 +15471,7 @@
       "l": "https://tvu.umsa.bo/documents/780216/12171558/Logo+TVU-Int.png/b67c9c61-7516-e38a-a425-72e61f3824c6?t=1751574228493",
       "r": "720p",
       "u": [
-        "https://edge.enhdtv.com/8026/index.m3u8",
-        "https://live.enhdtv.com:8081/8026/tracks-v1a1/mono.m3u8"
+        "https://edge.enhdtv.com/8026/index.m3u8"
       ]
     },
     {
