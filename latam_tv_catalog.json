@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-17 12:39",
+  "version": "2026-12-17 18:58",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -7668,8 +7668,7 @@
       "l": "https://i.imgur.com/7f7M7zl.png",
       "r": "720p",
       "u": [
-        "https://s.emisoras.tv:8081/metrotv/index.m3u8",
-        "https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8"
+        "https://s.emisoras.tv:8081/metrotv/index.m3u8"
       ]
     },
     {
@@ -8759,8 +8758,8 @@
       "r": "720p",
       "u": [
         "https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsES",
-        "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=TDTCh4nnelsES",
-        "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=IPTVgh26"
+        "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=IPTVgh26",
+        "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=TDTCh4nnelsES"
       ]
     },
     {
@@ -9719,6 +9718,7 @@
       "l": "https://i.imgur.com/bmNA8hq.png",
       "r": "1080p",
       "u": [
+        "http://181.78.23.26:45000/play/a04x",
         "https://cnn.hostlagarto.com/televida/playlist.m3u8",
         "https://tls-cl.cdnz.cl/televida/live/playlist.m3u8"
       ]
@@ -10069,7 +10069,8 @@
       "l": "https://i.imgur.com/22ebHAX.jpeg",
       "r": "720p",
       "u": [
-        "https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8"
+        "https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8",
+        "https://videoserver.tmcreativos.com:19360/amazonicatv/amazonicatv.m3u8"
       ]
     },
     {
@@ -15171,7 +15172,8 @@
       "l": "https://i.imgur.com/XwmUbfp.png",
       "r": "1080p",
       "u": [
-        "https://rds3gen.desdeparaguay.net/venusmedia/venusmedia/.m3u8"
+        "https://rds3gen.desdeparaguay.net/venusmedia/venusmedia/.m3u8",
+        "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8"
       ]
     },
     {
