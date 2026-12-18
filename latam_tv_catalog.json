@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-18 04:31",
+  "version": "2026-12-18 12:15",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -7426,7 +7426,8 @@
       "l": "https://i.imgur.com/CEuPoqG.png",
       "r": "720p",
       "u": [
-        "https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR="
+        "https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR=",
+        "https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8"
       ]
     },
     {
@@ -7882,8 +7883,7 @@
       "l": "https://i.imgur.com/C1mY5X4.png",
       "r": "1080p",
       "u": [
-        "https://canalsantaferts.argtelemax.workers.dev",
-        "https://canalsantaferts.argtelemax.workers.dev/"
+        "https://canalsantaferts.argtelemax.workers.dev"
       ]
     },
     {
@@ -9630,7 +9630,7 @@
       "l": "https://i.imgur.com/wDCqoor.png",
       "r": "720p",
       "u": [
-        "https://surtv-2.mddsoluciones.cl/play/ZZZ-WEB-001:ULpj2JxXM9/live/surtvweb/playlist.m3u8"
+        "https://cdnbarinas.tvzamora.com/tvchile/index.m3u8"
       ]
     },
     {
@@ -10070,8 +10070,7 @@
       "l": "https://i.imgur.com/22ebHAX.jpeg",
       "r": "720p",
       "u": [
-        "https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8",
-        "https://videoserver.tmcreativos.com:19360/amazonicatv/amazonicatv.m3u8"
+        "https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8"
       ]
     },
     {
@@ -10106,7 +10105,8 @@
       "l": "https://i.imgur.com/4aHrD2l.jpeg",
       "r": "720p",
       "u": [
-        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8"
+        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8",
+        "https://live-evg8.tv360.bitel.com.pe/bitel/antenasurtv/playlist.m3u8"
       ]
     },
     {
@@ -10588,7 +10588,6 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/LaTele_Per%C3%BA_2018_Logo.png/960px-LaTele_Per%C3%BA_2018_Logo.png",
       "r": "1080p",
       "u": [
-        "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion",
         "http://190.93.224.42/LA-TELE/index.m3u8"
       ]
     },
@@ -12615,7 +12614,8 @@
       "l": "https://i.imgur.com/QE0XWLh.png",
       "r": "720p",
       "u": [
-        "https://ddycmnicl95kp.cloudfront.net/live/g0j7tkd8z6ih/master.m3u8"
+        "https://ddycmnicl95kp.cloudfront.net/live/g0j7tkd8z6ih/master.m3u8",
+        "https://cdn4.wind.do/streams/antena21/antena21_master.m3u8"
       ],
       "n24": 1
     },
@@ -12627,7 +12627,8 @@
       "l": "https://i.imgur.com/zKWFgeQ.png",
       "r": "1080p",
       "u": [
-        "https://ddycmnicl95kp.cloudfront.net/live/1odfmwd056bc/master.m3u8"
+        "https://ddycmnicl95kp.cloudfront.net/live/1odfmwd056bc/master.m3u8",
+        "https://d1jagpxpm5efql.cloudfront.net/1_3/index.m3u8"
       ],
       "n24": 1
     },
@@ -15169,7 +15170,6 @@
       "l": "https://i.imgur.com/XwmUbfp.png",
       "r": "1080p",
       "u": [
-        "https://rds3gen.desdeparaguay.net/venusmedia/venusmedia/.m3u8",
         "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8"
       ]
     },
