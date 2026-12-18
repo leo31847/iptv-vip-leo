@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-18 12:15",
+  "version": "2026-12-18 19:22",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -356,8 +356,7 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Distrito_Comedia_logo.png/512px-Distrito_Comedia_logo.png",
       "r": "1080p",
       "u": [
-        "http://45.186.106.207:8000/play/a038/index.m3u8",
-        "http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8"
+        "http://45.186.106.207:8000/play/a038/index.m3u8"
       ]
     },
     {
@@ -9074,7 +9073,6 @@
       "l": "https://i.imgur.com/c1ME00r.png",
       "r": "1080p",
       "u": [
-        "http://15.204.196.147:22880/MEGA2-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8",
         "http://186.33.57.100:8000/play/a2q5/index.m3u8"
       ]
     },
@@ -10070,7 +10068,8 @@
       "l": "https://i.imgur.com/22ebHAX.jpeg",
       "r": "720p",
       "u": [
-        "https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8"
+        "https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8",
+        "https://videoserver.tmcreativos.com:19360/amazonicatv/amazonicatv.m3u8"
       ]
     },
     {
@@ -10152,7 +10151,8 @@
       "l": "https://i.imgur.com/fY9256H.png",
       "r": "1080p",
       "u": [
-        "http://190.93.224.42/ATV-PLUS/index.m3u8"
+        "http://190.93.224.42/ATV-PLUS/index.m3u8",
+        "http://45.171.108.253:8888/ATV/index.m3u8"
       ]
     },
     {
@@ -10610,7 +10610,8 @@
       "l": "https://i.imgur.com/q0dAWyj.png",
       "r": "1080p",
       "u": [
-        "https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3u8"
+        "https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3u8",
+        "http://45.171.108.253:8888/LATINA/index.m3u8"
       ]
     },
     {
@@ -10621,7 +10622,8 @@
       "l": "https://assets.rudo.video/assets/latina/live/logoApi_4b43aad719f5bbf7aa2813c2199e6e3e1755620584.png",
       "r": "1080p",
       "u": [
-        "https://dai.google.com/linear/hls/event/oYQGDqEGTmGdHE_fz9oLlg/master.m3u8"
+        "https://dai.google.com/linear/hls/event/oYQGDqEGTmGdHE_fz9oLlg/master.m3u8",
+        "https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latinanoticias/latinanoticias.smil/playlist.m3u8"
       ]
     },
     {
@@ -15458,7 +15460,7 @@
       "l": "https://i.imgur.com/7c0b4Y4.png",
       "r": "720p",
       "u": [
-        "https://edge.enhdtv.com/8214/index.m3u8"
+        "http://190.181.61.93:8000/play/a008/index.m3u8"
       ]
     },
     {
