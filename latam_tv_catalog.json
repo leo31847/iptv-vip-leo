@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-18 19:22",
+  "version": "2026-12-18 23:28",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -12062,8 +12062,7 @@
       "l": "https://i.imgur.com/ew44KOZ.png",
       "r": "1080p",
       "u": [
-        "https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8",
-        "https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8"
+        "https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8"
       ],
       "ref": "https://canalc.vercel.app"
     },
