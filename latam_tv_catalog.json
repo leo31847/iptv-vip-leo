@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-18 23:28",
+  "version": "2026-12-19 04:26",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -8264,8 +8264,8 @@
       "l": "https://cdn.m3u.cl/logo/1638_ADA_TV.png",
       "r": "720p",
       "u": [
-        "https://v4.tustreaming.cl/adatvchile/index.m3u8",
-        "https://live-evg10.tv360.bitel.com.pe/bitel/alasdeaguilaSRT/playlist.m3u8"
+        "https://live-evg10.tv360.bitel.com.pe/bitel/alasdeaguilaSRT/playlist.m3u8",
+        "https://v4.tustreaming.cl/adatvchile/index.m3u8"
       ]
     },
     {
@@ -8794,8 +8794,8 @@
       "l": "https://cdn.m3u.cl/logo/1649_EPA__TV.png",
       "r": "720p",
       "u": [
-        "https://v4.tustreaming.cl/edusauriotv/index.m3u8",
-        "https://live-evg10.tv360.bitel.com.pe/bitel/epatv/playlist.m3u8"
+        "https://live-evg10.tv360.bitel.com.pe/bitel/epatv/playlist.m3u8",
+        "https://v4.tustreaming.cl/edusauriotv/index.m3u8"
       ]
     },
     {
@@ -10104,8 +10104,7 @@
       "l": "https://i.imgur.com/4aHrD2l.jpeg",
       "r": "720p",
       "u": [
-        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8",
-        "https://live-evg8.tv360.bitel.com.pe/bitel/antenasurtv/playlist.m3u8"
+        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8"
       ]
     },
     {
@@ -11183,8 +11182,7 @@
       "l": "https://i.imgur.com/AsdBQa3.png",
       "r": "720p",
       "u": [
-        "https://live-evg11.tv360.bitel.com.pe/bitel/turbomixSRT/playlist.m3u8",
-        "https://7.innovatestream.pe:19360/turbomixoficial/turbomixoficial.m3u8"
+        "https://live-evg11.tv360.bitel.com.pe/bitel/turbomixSRT/playlist.m3u8"
       ]
     },
     {
@@ -12006,8 +12004,7 @@
       "l": "https://blogger.googleusercontent.com/img/a/AVvXsEgao1fVZ7tV_ExJErlM5JsI8Rxv5TXJSU7ZE6p-g_qSXOiRKrAjCmX650Aw1PYv6cPqML3eKDQGZ_Z5BPYpeLwwAbZay3g4mpTVBW9Xs5D9nEVPD1i9xfOKQsRCFrOJhBgRt9L9yhfLimbu7S4Ozio2tiZ5uc45lRtyS6RjMpI-Ts1n2m_THG8K19R4STns=w800",
       "r": "720p",
       "u": [
-        "https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8",
-        "https://streamtv.intervenhosting.net:3228/live/abejalestvlive.m3u8"
+        "https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8"
       ]
     },
     {
@@ -12062,7 +12059,8 @@
       "l": "https://i.imgur.com/ew44KOZ.png",
       "r": "1080p",
       "u": [
-        "https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8"
+        "https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8",
+        "https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8"
       ],
       "ref": "https://canalc.vercel.app"
     },
@@ -13547,7 +13545,7 @@
       "l": "https://i.imgur.com/EvX5aqI.png",
       "r": "720p",
       "u": [
-        "https://tv.wracanal10.com:3671/live/lunatvcanal53live.m3u8"
+        "https://stream.lunatv.do/hls/prueba.m3u8"
       ]
     },
     {
@@ -13734,7 +13732,7 @@
       "l": "https://montonestv.com/wp-content/uploads/2025/11/montones-logo.png",
       "r": "1080p",
       "u": [
-        "https://183.giatvcdn.com/ssh101/ssh101/montonestv1/playlist.m3u8"
+        "https://183.giatvcdn.com/ssh101/ssh101/montonestvrd/chunks.m3u8"
       ]
     },
     {
