@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-20 00:37",
+  "version": "2026-12-20 07:46",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -6798,8 +6798,7 @@
       "l": "https://tv.alterna.ar/alternatv.png",
       "r": "720p",
       "u": [
-        "https://tv.alterna.ar/live.m3u8",
-        "https://tv.alterna.ar/web/live.m3u8"
+        "https://tv.alterna.ar/live.m3u8"
       ],
       "n24": 1
     },
@@ -10101,8 +10100,7 @@
       "l": "https://i.imgur.com/4aHrD2l.jpeg",
       "r": "720p",
       "u": [
-        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8",
-        "https://live-evg8.tv360.bitel.com.pe/bitel/antenasurtv/playlist.m3u8"
+        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8"
       ]
     },
     {
@@ -12059,7 +12057,8 @@
       "l": "https://i.imgur.com/ew44KOZ.png",
       "r": "1080p",
       "u": [
-        "https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8"
+        "https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8",
+        "https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8"
       ],
       "ref": "https://canalc.vercel.app"
     },
@@ -14285,7 +14284,7 @@
       "l": "https://i.imgur.com/xhEAw7z.png",
       "r": "1080p",
       "u": [
-        "https://hls.tvabierta.net/hls/008.m3u8"
+        "https://canalesdominicanos.live/s.php?c=008&f=stream.m3u8"
       ],
       "n24": 1
     },
