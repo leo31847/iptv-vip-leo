@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-20 07:46",
+  "version": "2026-12-20 14:16",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -3080,8 +3080,7 @@
       "s": "¡Realmadrid TV trae la emocionante acción del principal club de fútbol español a Pluto TV! Desde el centro ...",
       "u": [
         "https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/67a3b45a21af380008133aa4/master.m3u8?advertisingId=&appName=web&appStoreUrl=&appVersion=DNT&app_name=&architecture=&buildVersion=&deviceDNT=0&deviceId=67a3b45a21af380008133aa4&deviceLat=&deviceLon=&deviceMake=web&deviceModel=web&deviceType=web&deviceVersion=DNT&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false&sid=904&terminate=false&userId=",
-        "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8",
-        "http://90.163.85.113:8093/stream/26/index.m3u8"
+        "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8"
       ]
     },
     {
@@ -5501,7 +5500,7 @@
       "l": "https://i.imgur.com/VKYzFpZ.png",
       "r": "720p",
       "u": [
-        "https://5e85d90130e77.streamlock.net/6020/6020/playlist.m3u8"
+        "https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8"
       ],
       "n24": 1
     },
@@ -6763,9 +6762,7 @@
       "l": "https://i.imgur.com/mSn7ACs.png",
       "r": "HD",
       "u": [
-        "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8",
-        "http://www.coninfo.net:1935/tvcinco/live1/chunklist_dl.m3u8?null=0",
-        "http://www.coninfo.net:1935/tvcinco/live2/playlist.m3u8"
+        "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8"
       ]
     },
     {
@@ -6798,7 +6795,8 @@
       "l": "https://tv.alterna.ar/alternatv.png",
       "r": "720p",
       "u": [
-        "https://tv.alterna.ar/live.m3u8"
+        "https://tv.alterna.ar/live.m3u8",
+        "https://tv.alterna.ar/web/live.m3u8"
       ],
       "n24": 1
     },
@@ -10100,7 +10098,8 @@
       "l": "https://i.imgur.com/4aHrD2l.jpeg",
       "r": "720p",
       "u": [
-        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8"
+        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8",
+        "https://live-evg8.tv360.bitel.com.pe/bitel/antenasurtv/playlist.m3u8"
       ]
     },
     {
@@ -10742,7 +10741,6 @@
       "l": "https://i.imgur.com/ScCAgGB.png",
       "r": "720p",
       "u": [
-        "https://7.innovatestream.pe:19360/nativatv/nativatv.m3u8",
         "https://live-evg7.tv360.bitel.com.pe/bitel/nativachanchamayoSRT/playlist.m3u8"
       ]
     },
