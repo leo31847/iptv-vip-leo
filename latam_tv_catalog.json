@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-20 14:16",
+  "version": "2026-12-20 19:54",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -6762,7 +6762,8 @@
       "l": "https://i.imgur.com/mSn7ACs.png",
       "r": "HD",
       "u": [
-        "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8"
+        "https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8",
+        "http://www.coninfo.net:1935/tvcinco/live1/chunklist_dl.m3u8?null=0"
       ]
     },
     {
