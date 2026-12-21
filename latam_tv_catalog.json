@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-21 04:39",
+  "version": "2026-12-21 14:43",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -4719,7 +4719,8 @@
       "l": "https://platform-static.cdn.mdstrm.com/player/logo/5efe501c21d05a0722152f6d.png",
       "r": "HD",
       "u": [
-        "http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8"
+        "http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8",
+        "http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8?null=0"
       ]
     },
     {
@@ -8752,7 +8753,8 @@
       "r": "720p",
       "u": [
         "https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsES",
-        "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=IPTVgh26"
+        "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=IPTVgh26",
+        "https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=TDTCh4nnelsES"
       ]
     },
     {
@@ -8787,7 +8789,8 @@
       "l": "https://cdn.m3u.cl/logo/1649_EPA__TV.png",
       "r": "720p",
       "u": [
-        "https://live-evg10.tv360.bitel.com.pe/bitel/epatv/playlist.m3u8"
+        "https://live-evg10.tv360.bitel.com.pe/bitel/epatv/playlist.m3u8",
+        "https://v4.tustreaming.cl/edusauriotv/index.m3u8"
       ]
     },
     {
@@ -9263,7 +9266,8 @@
       "l": "https://i.imgur.com/8DXWU8z.png",
       "r": "720p",
       "u": [
-        "https://v2.tustreaming.cl/americamovil/index.m3u8"
+        "https://v2.tustreaming.cl/americamovil/index.m3u8",
+        "https://v2.tustreaming.cl/radioamericatv/index.m3u8"
       ]
     },
     {
@@ -10095,7 +10099,8 @@
       "l": "https://i.imgur.com/4aHrD2l.jpeg",
       "r": "720p",
       "u": [
-        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8"
+        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8",
+        "https://live-evg8.tv360.bitel.com.pe/bitel/antenasurtv/playlist.m3u8"
       ]
     },
     {
@@ -16260,7 +16265,8 @@
       "l": "https://i.imgur.com/sxFh1dw.png",
       "r": "720p",
       "u": [
-        "https://mdstrm.com/live-stream-playlist/65a1d2fd7e7f14355550d570.m3u8"
+        "https://mdstrm.com/live-stream-playlist/65a1d2fd7e7f14355550d570.m3u8",
+        "https://streaming.onnethn.com/AZTECA_HONDURAS/playlist.m3u8"
       ]
     },
     {
