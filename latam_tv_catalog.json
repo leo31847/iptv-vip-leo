@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-21 14:43",
+  "version": "2026-12-21 22:55",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -181,8 +181,7 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Win_Sports_logo_2019.png/512px-Win_Sports_logo_2019.png",
       "r": "1080p",
       "u": [
-        "http://138.121.15.230:9002/WIN-SPORT/index.m3u8",
-        "http://181.78.12.119:16123/play/ch18/index.m3u8"
+        "http://138.121.15.230:9002/WIN-SPORT/index.m3u8"
       ]
     },
     {
@@ -3079,8 +3078,7 @@
       "p": "67a3b45a21af380008133aa4",
       "s": "¡Realmadrid TV trae la emocionante acción del principal club de fútbol español a Pluto TV! Desde el centro ...",
       "u": [
-        "https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/67a3b45a21af380008133aa4/master.m3u8?advertisingId=&appName=web&appStoreUrl=&appVersion=DNT&app_name=&architecture=&buildVersion=&deviceDNT=0&deviceId=67a3b45a21af380008133aa4&deviceLat=&deviceLon=&deviceMake=web&deviceModel=web&deviceType=web&deviceVersion=DNT&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false&sid=904&terminate=false&userId=",
-        "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8"
+        "https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/67a3b45a21af380008133aa4/master.m3u8?advertisingId=&appName=web&appStoreUrl=&appVersion=DNT&app_name=&architecture=&buildVersion=&deviceDNT=0&deviceId=67a3b45a21af380008133aa4&deviceLat=&deviceLon=&deviceMake=web&deviceModel=web&deviceType=web&deviceVersion=DNT&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false&sid=904&terminate=false&userId="
       ]
     },
     {
@@ -4720,7 +4718,8 @@
       "r": "HD",
       "u": [
         "http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8",
-        "http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8?null=0"
+        "http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8?null=0",
+        "http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8?null=0?ref=http://www.multimedios.com"
       ]
     },
     {
@@ -9623,7 +9622,7 @@
       "l": "https://i.imgur.com/wDCqoor.png",
       "r": "720p",
       "u": [
-        "https://cdnbarinas.tvzamora.com/tvchile/index.m3u8"
+        "https://surtv-2.mddsoluciones.cl/play/ZZZ-WEB-001:ULpj2JxXM9/live/surtvweb/playlist.m3u8"
       ]
     },
     {
@@ -10548,8 +10547,7 @@
       "l": "https://i.imgur.com/cgHjg1e.png",
       "r": "720p",
       "u": [
-        "https://iptv-pe-x-7-g3s-video.egostreaming.pe/karibenatv_685a-pe-a5676-584412/index.fmp4.m3u8",
-        "http://187.102.210.46/KARIBENA/index.m3u8"
+        "https://iptv-pe-x-7-g3s-video.egostreaming.pe/karibenatv_685a-pe-a5676-584412/index.fmp4.m3u8"
       ]
     },
     {
@@ -11694,8 +11692,7 @@
       "r": "1080p",
       "u": [
         "https://makrodigitaltv.makrodigital.com/makrodigitaltelevision/iptv/playlist.m3u8",
-        "http://iptv.makrodigitaltv.makrodigital.com:8081/makrodigitaltelevision/iptv/playlist.m3u8",
-        "http://205.235.6.29:8000/play/a0wp/index.m3u8"
+        "http://iptv.makrodigitaltv.makrodigital.com:8081/makrodigitaltelevision/iptv/playlist.m3u8"
       ],
       "ref": "https://makrodigitaltelevision.com"
     },
@@ -12000,7 +11997,8 @@
       "l": "https://blogger.googleusercontent.com/img/a/AVvXsEgao1fVZ7tV_ExJErlM5JsI8Rxv5TXJSU7ZE6p-g_qSXOiRKrAjCmX650Aw1PYv6cPqML3eKDQGZ_Z5BPYpeLwwAbZay3g4mpTVBW9Xs5D9nEVPD1i9xfOKQsRCFrOJhBgRt9L9yhfLimbu7S4Ozio2tiZ5uc45lRtyS6RjMpI-Ts1n2m_THG8K19R4STns=w800",
       "r": "720p",
       "u": [
-        "https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8"
+        "https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8",
+        "https://streamtv.intervenhosting.net:3228/live/abejalestvlive.m3u8"
       ]
     },
     {
@@ -12278,7 +12276,6 @@
       "l": "https://i.imgur.com/AJIN8Dc.png",
       "r": "720p",
       "u": [
-        "https://cdnbarinas.tvzamora.com/showven/index.m3u8",
         "http://200.59.191.177:8000/play/a0lf/index.m3u8"
       ]
     },
@@ -15431,7 +15428,7 @@
       "l": "https://i.imgur.com/V6wxEdh.png",
       "r": "1080p",
       "u": [
-        "https://castv10.plugstreaming.com:19360/redtv/redtv.m3u8"
+        "https://master.tucableip.com/tvlatina/index.m3u8"
       ]
     },
     {
@@ -17115,8 +17112,7 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Sony_Movies_Latin_America_logo.png/512px-Sony_Movies_Latin_America_logo.png",
       "r": "1080p",
       "u": [
-        "http://45.186.106.207:8000/play/a082/index.m3u8",
-        "https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8"
+        "http://45.186.106.207:8000/play/a082/index.m3u8"
       ]
     },
     {
