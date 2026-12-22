@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-22 13:48",
+  "version": "2026-12-22 20:19",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -5281,7 +5281,8 @@
       "l": "https://i.imgur.com/edaAexc.png",
       "r": "720p",
       "u": [
-        "https://video.ejeserver.com/live/nets.m3u8"
+        "https://video.ejeserver.com/live/nets.m3u8",
+        "https://movil.ejeserver.com/live/nets.m3u8"
       ],
       "n24": 1
     },
@@ -5498,7 +5499,7 @@
       "l": "https://i.imgur.com/VKYzFpZ.png",
       "r": "720p",
       "u": [
-        "https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8"
+        "https://5e85d90130e77.streamlock.net/6020/6020/playlist.m3u8"
       ],
       "n24": 1
     },
@@ -6795,8 +6796,7 @@
       "l": "https://tv.alterna.ar/alternatv.png",
       "r": "720p",
       "u": [
-        "https://tv.alterna.ar/live.m3u8",
-        "https://tv.alterna.ar/web/live.m3u8"
+        "https://tv.alterna.ar/live.m3u8"
       ],
       "n24": 1
     },
@@ -7662,7 +7662,8 @@
       "l": "https://i.imgur.com/7f7M7zl.png",
       "r": "720p",
       "u": [
-        "https://s.emisoras.tv:8081/metrotv/index.m3u8"
+        "https://s.emisoras.tv:8081/metrotv/index.m3u8",
+        "https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8"
       ]
     },
     {
@@ -10307,8 +10308,7 @@
       "l": "https://i.imgur.com/42aE0nm.jpeg",
       "r": "720p",
       "u": [
-        "https://live-evg7.tv360.bitel.com.pe/bitel/casmatvSRT-TRA/playlist.m3u8",
-        "https://micanal.ovh/livestreams/349.MH2YEGDCHBVR.m3u8"
+        "https://live-evg7.tv360.bitel.com.pe/bitel/casmatvSRT-TRA/playlist.m3u8"
       ]
     },
     {
