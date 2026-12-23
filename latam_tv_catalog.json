@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-22 20:19",
+  "version": "2026-12-23 02:02",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -6612,8 +6612,7 @@
       "l": "https://i.imgur.com/sjxVdPh.png",
       "r": "1080p",
       "u": [
-        "https://60417ddeaf0d9.streamlock.net/montemorelos/videomontemorelos/playlist.m3u8",
-        "https://60417ddeaf0d9.streamlock.net:443/montemorelos/videomontemorelos/playlist.m3u8?PlaylistM3UCL"
+        "https://60417ddeaf0d9.streamlock.net/montemorelos/videomontemorelos/playlist.m3u8"
       ],
       "n24": 1
     },
@@ -6796,7 +6795,8 @@
       "l": "https://tv.alterna.ar/alternatv.png",
       "r": "720p",
       "u": [
-        "https://tv.alterna.ar/live.m3u8"
+        "https://tv.alterna.ar/live.m3u8",
+        "https://tv.alterna.ar/web/live.m3u8"
       ],
       "n24": 1
     },
@@ -10308,7 +10308,8 @@
       "l": "https://i.imgur.com/42aE0nm.jpeg",
       "r": "720p",
       "u": [
-        "https://live-evg7.tv360.bitel.com.pe/bitel/casmatvSRT-TRA/playlist.m3u8"
+        "https://live-evg7.tv360.bitel.com.pe/bitel/casmatvSRT-TRA/playlist.m3u8",
+        "https://micanal.ovh/livestreams/349.MH2YEGDCHBVR.m3u8"
       ]
     },
     {
@@ -12052,7 +12053,6 @@
       "l": "https://i.imgur.com/ew44KOZ.png",
       "r": "1080p",
       "u": [
-        "https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8",
         "https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8"
       ],
       "ref": "https://canalc.vercel.app"
@@ -15161,7 +15161,7 @@
       "l": "https://i.imgur.com/XwmUbfp.png",
       "r": "1080p",
       "u": [
-        "https://rds3gen.desdeparaguay.net/venusmedia/venusmedia/.m3u8"
+        "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8"
       ]
     },
     {
