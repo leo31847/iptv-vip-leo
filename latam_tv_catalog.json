@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-23 02:02",
+  "version": "2026-12-23 08:43",
   "totalChannels": 1452,
   "totalSignals": 1519,
   "plutoCount": 277,
@@ -6612,7 +6612,8 @@
       "l": "https://i.imgur.com/sjxVdPh.png",
       "r": "1080p",
       "u": [
-        "https://60417ddeaf0d9.streamlock.net/montemorelos/videomontemorelos/playlist.m3u8"
+        "https://60417ddeaf0d9.streamlock.net/montemorelos/videomontemorelos/playlist.m3u8",
+        "https://60417ddeaf0d9.streamlock.net:443/montemorelos/videomontemorelos/playlist.m3u8?PlaylistM3UCL"
       ],
       "n24": 1
     },
@@ -10074,7 +10075,6 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Am%C3%A9rica_Televisi%C3%B3n.svg/500px-Am%C3%A9rica_Televisi%C3%B3n.svg.png",
       "r": "1080p",
       "u": [
-        "http://190.93.224.42/AMERICA-TV/index.m3u8",
         "http://38.250.174.39:8199/play/a017/index.m3u8"
       ]
     },
@@ -10098,8 +10098,7 @@
       "l": "https://i.imgur.com/4aHrD2l.jpeg",
       "r": "720p",
       "u": [
-        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8",
-        "https://live-evg8.tv360.bitel.com.pe/bitel/antenasurtv/playlist.m3u8"
+        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8"
       ]
     },
     {
@@ -10133,8 +10132,7 @@
       "l": "https://i.imgur.com/LnyVa5H.png",
       "r": "1080p",
       "u": [
-        "http://190.93.224.42/ATV/index.m3u8",
-        "http://190.93.224.42/ATV-SUR/index.m3u8"
+        "https://movil.ejeserver.com/live/atvcol.m3u8"
       ]
     },
     {
@@ -10145,7 +10143,6 @@
       "l": "https://i.imgur.com/fY9256H.png",
       "r": "1080p",
       "u": [
-        "http://190.93.224.42/ATV-PLUS/index.m3u8",
         "http://45.171.108.253:8888/ATV/index.m3u8"
       ]
     },
@@ -10285,7 +10282,6 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Identidad_Peruana_ipe_2020.png/960px-Identidad_Peruana_ipe_2020.png",
       "r": "720p",
       "u": [
-        "http://190.93.224.42/IPE/index.m3u8",
         "http://187.102.210.46/IPE/index.m3u8"
       ]
     },
@@ -10558,7 +10554,6 @@
       "l": "https://i.imgur.com/2fziU2B.png",
       "r": "1080p",
       "u": [
-        "http://190.93.224.42/LIGA-1-MAX/index.m3u8",
         "http://186.33.57.100:8000/play/a2lc/index.m3u8"
       ]
     },
@@ -10807,7 +10802,7 @@
       "l": "https://upload.wikimedia.org/wikipedia/commons/2/26/Panamericana_tv_2009.png",
       "r": "1080p",
       "u": [
-        "http://190.93.224.42/PANAMERICANA/index.m3u8"
+        "http://181.224.200.5:2277/play/kkio/index.m3u8"
       ]
     },
     {
@@ -12545,7 +12540,6 @@
       "l": "https://i.imgur.com/dyJyuXc.png",
       "r": "1080p",
       "u": [
-        "https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8",
         "https://stream.haislin.com/ahoratv/index.m3u8"
       ],
       "n24": 1
@@ -16261,8 +16255,7 @@
       "l": "https://i.imgur.com/sxFh1dw.png",
       "r": "720p",
       "u": [
-        "https://mdstrm.com/live-stream-playlist/65a1d2fd7e7f14355550d570.m3u8",
-        "https://streaming.onnethn.com/AZTECA_HONDURAS/playlist.m3u8"
+        "https://mdstrm.com/live-stream-playlist/65a1d2fd7e7f14355550d570.m3u8"
       ]
     },
     {
