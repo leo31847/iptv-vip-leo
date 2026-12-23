@@ -2846,37 +2846,180 @@ def main():
     except Exception as e:
         print("[!] Error exportando series_catalog.json:", e)
 
-    # 8.1 Exportar latam_tv_catalog.json sincronizado para Omega Music Mobile
+    # 8.1 Exportar latam_tv_catalog.json sincronizado Y DEPURADO DE CANALES CAIDOS para Omega Music Mobile
     try:
         cat_file = os.path.join(APP_DIR, "latam_tv_catalog.json")
+        cat_radar_file = os.path.join(APP_DIR, "latam_tv_radar.json")
         export_cat = load_json(cat_file, {})
         if not isinstance(export_cat, dict) or 'countries' not in export_cat:
             export_cat = load_json(LATAM_CATALOG_PATH, {})
         if isinstance(export_cat, dict) and 'channels' in export_cat:
-            # Mapear URLs verificadas a los canales del catalogo
+            # Mapear URLs verificadas vivas del robot (FASE A + FASE B)
             url_map = {}
             for ch in ordered:
                 k = key_for_dedup(clean_channel_name(ch['name']))
                 if k and ch['urls']:
                     url_map[k] = ch['urls']
-            
-            updated_count = 0
+
+            # Cargar radar previo de canales caidos del catalogo movil para intentar resucitarlos
+            prev_radar_list = load_json(cat_radar_file, [])
+            if not isinstance(prev_radar_list, list):
+                prev_radar_list = []
+
+            active_by_id = {}
+            ordered_ids = []
             for ch in export_cat.get('channels', []):
+                cid = ch.get('id') or key_for_dedup(clean_channel_name(ch.get('n', '')))
+                if cid and cid not in active_by_id:
+                    active_by_id[cid] = ch
+                    ordered_ids.append(cid)
+            radar_by_id = {}
+            for ch in prev_radar_list:
+                cid = ch.get('id') or key_for_dedup(clean_channel_name(ch.get('n', '')))
+                if cid and cid not in active_by_id and cid not in radar_by_id:
+                    radar_by_id[cid] = ch
+
+            # Identificar todas las URLs de canales no-Pluto que aun no han sido sondeadas en esta corrida
+            urls_to_probe_cat = set()
+            for ch_src in (list(active_by_id.values()) + list(radar_by_id.values())):
+                if ch_src.get('p'):
+                    continue  # Pluto TV se autentica dinamicamente en vivo via boot.pluto.tv JWT v4
+                k = key_for_dedup(clean_channel_name(ch_src.get('n', '')))
+                if k in url_map:
+                    continue
+                for u in (ch_src.get('u') or []):
+                    if u and u not in status:
+                        urls_to_probe_cat.add(u)
+
+            cat_status = dict(status)
+            if urls_to_probe_cat:
+                probe_list = sorted(urls_to_probe_cat)
+                print("[+] FASE 8.1: auditando %d senales directas de latam_tv_catalog + radar..." % len(probe_list))
+                with ThreadPoolExecutor(max_workers=96) as ex:
+                    res_first = dict(zip(probe_list, ex.map(lambda u: probe(u, 4.5), probe_list)))
+                cat_status.update(res_first)
+                retry_cat = [u for u, s in res_first.items() if s == DEAD]
+                if retry_cat:
+                    print("    -> reintentando %d senales caidas del catalogo con paciencia (8s)..." % len(retry_cat))
+                    with ThreadPoolExecutor(max_workers=64) as ex:
+                        for u, s in zip(retry_cat, ex.map(lambda u: probe(u, 8.0), retry_cat)):
+                            cat_status[u] = s
+
+            # Detectar si hubo apagon total de red para no purgar por error
+            tested_vals = [cat_status[u] for u in urls_to_probe_cat if u in cat_status]
+            cat_dead_ratio = (sum(1 for s in tested_vals if s == DEAD) / len(tested_vals)) if tested_vals else 0.0
+            cat_net_glitch = network_glitch or (len(tested_vals) >= 40 and cat_dead_ratio > 0.78)
+            if cat_net_glitch:
+                print("[!] FASE 8.1: posible falla masiva de red (%.0f%%) -> no se purgan canales del catalogo." % (cat_dead_ratio * 100))
+
+            alive_cat_channels = []
+            next_radar = []
+            updated_count = 0
+            purged_count = 0
+            repaired_cat_count = 0
+            resurrected_cat_count = 0
+
+            def _try_pool_repair(ch_name, existing_urls):
+                k_rep = key_for_dedup(clean_channel_name(ch_name))
+                p_entry = pool.get(k_rep)
+                if not p_entry:
+                    return []
+                found = []
+                for cand in p_entry.get('urls', [])[:6]:
+                    if not cand or cand in existing_urls:
+                        continue
+                    if is_foreign_garbage(ch_name, "", cand):
+                        continue
+                    st_c = cat_status.get(cand)
+                    if st_c is None:
+                        st_c = probe(cand, 4.5)
+                        cat_status[cand] = st_c
+                    if st_c == OK:
+                        found.append(cand)
+                        if len(found) >= 2:
+                            break
+                return found
+
+            for cid in ordered_ids:
+                ch = active_by_id[cid]
+                if ch.get('p'):
+                    alive_cat_channels.append(ch)
+                    continue
                 k = key_for_dedup(clean_channel_name(ch.get('n', '')))
                 if k in url_map:
                     ch['u'] = url_map[k][:MAX_URLS_PER_CHANNEL]
                     updated_count += 1
-            
+                    alive_cat_channels.append(ch)
+                    continue
+                orig_urls = [u for u in (ch.get('u') or []) if u]
+                alive_urls = [u for u in orig_urls if cat_status.get(u) == OK]
+                if alive_urls:
+                    ch['u'] = alive_urls[:MAX_URLS_PER_CHANNEL]
+                    alive_cat_channels.append(ch)
+                    continue
+                # Intentar reparar desde el pool hispano antes de enviar al radar
+                rep_urls = _try_pool_repair(ch.get('n', ''), set(orig_urls))
+                if rep_urls:
+                    ch['u'] = rep_urls[:MAX_URLS_PER_CHANNEL]
+                    repaired_cat_count += 1
+                    alive_cat_channels.append(ch)
+                    continue
+                if cat_net_glitch:
+                    alive_cat_channels.append(ch)
+                else:
+                    purged_count += 1
+                    next_radar.append(ch)
+
+            # Intentar resucitar canales que estaban en latam_tv_radar.json
+            for cid, ch in radar_by_id.items():
+                k = key_for_dedup(clean_channel_name(ch.get('n', '')))
+                if k in url_map:
+                    ch['u'] = url_map[k][:MAX_URLS_PER_CHANNEL]
+                    alive_cat_channels.append(ch)
+                    resurrected_cat_count += 1
+                    continue
+                orig_urls = [u for u in (ch.get('u') or []) if u]
+                alive_urls = [u for u in orig_urls if cat_status.get(u) == OK]
+                if alive_urls:
+                    ch['u'] = alive_urls[:MAX_URLS_PER_CHANNEL]
+                    alive_cat_channels.append(ch)
+                    resurrected_cat_count += 1
+                    continue
+                rep_urls = _try_pool_repair(ch.get('n', ''), set(orig_urls))
+                if rep_urls:
+                    ch['u'] = rep_urls[:MAX_URLS_PER_CHANNEL]
+                    alive_cat_channels.append(ch)
+                    resurrected_cat_count += 1
+                    continue
+                next_radar.append(ch)
+
+            total_sigs = sum(len(c.get('u') or []) + (1 if c.get('p') and not (c.get('u') or []) else 0) for c in alive_cat_channels)
+            export_cat['channels'] = alive_cat_channels
+            export_cat['totalChannels'] = len(alive_cat_channels)
+            export_cat['total'] = len(alive_cat_channels)
+            export_cat['totalSignals'] = total_sigs
+            export_cat['deadPurged'] = len(next_radar)
             export_cat['version'] = time.strftime('%Y-%m-%d %H:%M')
-            with open(cat_file, 'w', encoding='utf-8') as cf:
-                json.dump(export_cat, cf, ensure_ascii=False, indent=2)
-            print("[+] latam_tv_catalog.json actualizado exitosamente (%d canales refrescados)" % updated_count)
+
+            tmp_cf = cat_file + '.tmp'
+            with open(tmp_cf, 'w', encoding='utf-8') as cf:
+                json.dump(export_cat, cf, ensure_ascii=False, separators=(',', ':'))
+            os.replace(tmp_cf, cat_file)
+
+            tmp_rf = cat_radar_file + '.tmp'
+            with open(tmp_rf, 'w', encoding='utf-8') as rf:
+                json.dump(next_radar, rf, ensure_ascii=False, separators=(',', ':'))
+            os.replace(tmp_rf, cat_radar_file)
+
+            print("[+] latam_tv_catalog.json DEPURADO: %d vivos (%d refrescados, %d reparados, %d resucitados) | %d caidos movidos a radar" % (
+                len(alive_cat_channels), updated_count, repaired_cat_count, resurrected_cat_count, len(next_radar)
+            ))
 
             # Sincronizar en assets de Omega Mobile
             omega_assets_dir = r"C:\Users\leoka\.gemini\antigravity\scratch\omega_music_app\assets"
             if os.path.exists(omega_assets_dir):
                 with open(os.path.join(omega_assets_dir, "latam_tv_catalog.json"), 'w', encoding='utf-8') as ocf:
-                    json.dump(export_cat, ocf, ensure_ascii=False, indent=2)
+                    json.dump(export_cat, ocf, ensure_ascii=False, separators=(',', ':'))
     except Exception as e:
         print("[!] Error exportando latam_tv_catalog.json:", e)
 
