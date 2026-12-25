@@ -1001,7 +1001,6 @@
   "https://cdnbarinas.tvzamora.com/antv/index.m3u8": 1,
   "https://ventdelnord.tv:8080/escala/directe.m3u8": 1,
   "https://cdnbarinas.tvzamora.com/eltrece/index.m3u8": 1,
-  "https://maximatv.net/hls/stream.m3u8": 1,
   "https://cdnbarinas.tvzamora.com/tvchile/index.m3u8": 1,
   "https://fox.hostlagarto.com:8081/toursporttv/playlist.m3u8": 1,
   "https://castv10.plugstreaming.com:19360/redtv/redtv.m3u8": 1,
@@ -1047,7 +1046,6 @@
   "https://reflect-creatv.cablecast.tv/live-16/live/stream-3/live.m3u8": 2,
   "https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8": 2,
   "https://v2.siar.us/tatv/live.sdp/playlist.m3u8": 2,
-  "https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8": 1,
   "https://streaming004.gestec-video.com/hls/7TVMALAGA.m3u8": 1,
   "https://canalsantaferts.argtelemax.workers.dev": 1,
   "https://senadolive.akamaized.net/hls/live/2006595/punto6/master.m3u8": 1,
@@ -1062,7 +1060,6 @@
   "https://videoserver.tmcreativos.com:19360/tvcosmos/tvcosmos.m3u8": 1,
   "http://181.224.200.5:2277/play/kkio/index.m3u8": 1,
   "https://edge.enhdtv.com/sigloxxi/index.m3u8": 1,
-  "https://iptv.ixfo.com.ar:30443/live/TelePosadasTv/playlist.m3u8": 2,
   "http://181.224.200.5:2277/play/a0dx/index.m3u8": 1,
   "https://5790d294af2dc.streamlock.net/cenovision/cenovision/playlist.m3u8": 1,
   "https://vdo6.instainternet.com:3272/live/jobetalborezlive.m3u8": 1,
@@ -1076,11 +1073,9 @@
   "https://iptv.ixfo.com.ar:30443/live/RadioUpTvStreaming/playlist.m3u8": 1,
   "https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/playlist.m3u8?null=0": 1,
   "https://5790d294af2dc.streamlock.net/alcarrizostv/alcarrizostv/playlist.m3u8": 1,
-  "http://38.250.174.39:8199/play/a017/index.m3u8": 1,
   "http://ch14.tv/live/ch4teen1/playlist.m3u8": 1,
   "http://ch14.tv/live/ch4teenlive3/playlist.m3u8": 1,
   "https://cloud5.livescast.com:19360/bebetotv/bebetotv.m3u8": 1,
-  "https://tv.arkeo.cl:1936/kymczwbrge/kymczwbrge/playlist.m3u8": 2,
   "http://186.33.57.100:8000/play/a2il/index.m3u8": 1,
   "https://daiconnect.com/live/hls/tvup/rk-oficiosperdidos/.m3u8?ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=com.rakuten.tv&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_classification=0&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_did=&ads_env=prod&ads_gam_correlator=&ads_gdpr_consent=&ads_market=es&ads_opt_out_flag=1&ads_os_language=&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_rtv_content_id=6179&ads_rtv_content_language=spa&ads_streaming_id=bad9b1b5-ea16-4a0b-b4c6-42c6011d92e0&ads_tcs_channel_id=927&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor": 1,
   "https://edge.enhdtv.com/redamerica/index.m3u8": 1,
@@ -1099,14 +1094,10 @@
   "http://168.196.127.137:6001/play/a09m/index.m3u8": 1,
   "http://168.196.127.137:6001/play/a08n/index.m3u8": 1,
   "http://168.196.127.137:6001/play/a08r/index.m3u8": 1,
-  "http://168.228.44.241:9997/play/a071/index.m3u8": 1,
   "http://168.196.127.137:6001/play/a097/index.m3u8": 1,
-  "https://ztnr.rtve.es/ztnr/5468585.m3u8": 1,
+  "https://ztnr.rtve.es/ztnr/5468585.m3u8": 2,
   "http://168.196.127.137:6001/play/a06j/index.m3u8": 1,
   "http://159.203.148.226/live/farra.m3u8": 1,
-  "https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8": 2,
-  "https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8": 1,
-  "http://168.228.44.241:9997/play/a073/index.m3u8": 1,
   "http://168.196.127.137:6001/play/a071/index.m3u8": 1,
   "http://159.203.148.226/live/farra.m3u8?PlaylistM3UCL": 1,
   "http://168.196.127.137:6001/play/a04m/index.m3u8": 1,
@@ -1117,73 +1108,34 @@
   "http://168.196.127.137:6001/play/a06p/index.m3u8": 1,
   "https://edge.essastream.com/vozzmedia/index.m3u8": 1,
   "http://168.196.127.137:6001/play/a080/index.m3u8": 1,
-  "http://168.228.44.241:9997/play/a09e/index.m3u8": 1,
-  "http://168.228.44.241:9997/play/a09d/index.m3u8": 1,
-  "http://181.78.211.244:8005/play/a09u/index.m3u8": 1,
   "http://181.78.23.26:45000/play/a04r": 1,
   "https://movil.ejeserver.com/live/veotv.m3u8": 1,
   "http://181.78.211.244:8005/play/a09n": 2,
-  "http://212.5.144.156/tnt/index.m3u8": 1,
   "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8": 2,
-  "https://cloud2.streaminglivehd.com:1936/8004/8004/playlist.m3u8": 1,
-  "https://canaletaplus.com:3922/live/cosmoslive.m3u8": 1,
-  "https://www.opencaster.com/resources/hls_stream/cultura24.m3u8": 1,
-  "https://www.opencaster.com/resources/hls_stream/cultura24.m3u8?PlaylistM3UCL": 1,
-  "https://183.giatvcdn.com/ssh101/ssh101/guaymatetv/playlist.m3u8": 1,
-  "https://stream.unison.mx/hls/unisontvatem.m3u8": 1,
-  "http://212.5.144.156:8080/cartoon/index.m3u8": 1,
-  "https://live-evg8.tv360.bitel.com.pe/bitel/atlantisSRT/playlist.m3u8": 1,
-  "https://play.folkloretv.pe/StreamSD/index.m3u8": 1,
   "https://183.giatvcdn.com/ssh101/ssh101/montonestv1/playlist.m3u8": 1,
-  "https://ares.disfrutaenlared.com:1936/megatv/megatv/playlist.m3u8": 1,
   "http://138.59.177.78:9999/play/a0a3/index.m3u8": 1,
-  "https://live-evg10.tv360.bitel.com.pe/bitel/abctv/playlist.m3u8": 1,
-  "https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8": 1,
   "https://videoserver.tmcreativos.com:19360/amazonicatv/amazonicatv.m3u8": 1,
-  "http://190.93.224.42/ATV/index.m3u8": 1,
-  "http://190.93.224.42/ATV-PLUS/index.m3u8": 1,
-  "https://cdn.streamhispanatv.net:3549/live/barbetvlive.m3u8": 2,
-  "https://5fe2654d6127d.streamlock.net/cadenaa/videocadenaa/playlist.m3u8": 1,
   "https://live-evg11.tv360.bitel.com.pe/bitel/mastvSRT/playlist.m3u8": 2,
   "https://wowzasrv.chaco.gov.ar/Streamtv/chacotv/playlist.m3u8": 2,
-  "http://190.93.224.42/EXITOSA/index.m3u8": 1,
   "https://tv.centaurychile.com/imperial/streams/EnCyCiwNLsqEQ2kv2852222720686498.m3u8": 1,
   "https://s3.tvdatta.com:3700/live/jjrtvlive.m3u8": 1,
-  "https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8": 1,
   "https://loretotv.moxapps.shop/live/QFM7KYOlxWd47ybXB3Z1u2P13Py1/index.m3u8": 1,
   "https://edge.essastream.com/noticias16/playlist.m3u8": 1,
   "https://183.giatvcdn.com/ssh101/ssh101/ratvbol/playlist.m3u8": 1,
-  "https://59d39900ebfb8.streamlock.net/rytqrolive/rytqrolive/playlist.m3u8?PlaylistM3UCL": 2,
   "https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8": 1,
   "https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8?PlaylistM3UCL": 1,
-  "https://video.telemotril.com/telemotril-channel-1/index.m3u8": 1,
-  "https://live-evg11.tv360.bitel.com.pe/bitel/tvmarSRT/playlist.m3u8": 1,
-  "http://190.93.224.42/TV-PERU-NOTICIAS/index.m3u8": 1,
-  "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8": 1,
   "https://tvmaxsa.com.py/hls/FB-430927919930380-0-AbzjnbAzAIR0NaFg.m3u8": 1,
   "https://h.jcp.live.opencaster.com/play_src/index.m3u8": 1,
-  "https://www.opencaster.com/resources/hls_stream/hipodromojcp2.m3u8": 1,
   "http://animezonetv.net/hls/stream.m3u8": 1,
-  "https://59d39900ebfb8.streamlock.net/top102/top102/playlist.m3u8": 1,
-  "https://59d39900ebfb8.streamlock.net/top107/top107/playlist.m3u8": 1,
+  "https://59d39900ebfb8.streamlock.net/top102/top102/playlist.m3u8": 2,
   "https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8": 1,
-  "https://copaco.desdeparaguay.net/venusmedia/venusmedia_alt/playlist.m3u8": 1,
-  "https://live1.ovalcast.com:3916/live/bcngospeltvlive.m3u8": 1,
-  "http://vivo.canal3tacural.com.ar:8081/hls/stream.m3u8": 1,
-  "https://v2.tustreaming.cl/chiloered/index.m3u8": 1,
+  "https://copaco.desdeparaguay.net/venusmedia/venusmedia_alt/playlist.m3u8": 2,
   "https://617c5175c970b.streamlock.net:4444/13max2/live13maxtv2026/playlist.m3u8": 1,
-  "https://59d39900ebfb8.streamlock.net/islatv/islatv/playlist.m3u8": 1,
   "https://stream.berosat.live/hls/monde24h-tv-index/monde24h-tv-index.m3u8": 1,
-  "https://59d39900ebfb8.streamlock.net/rcv/rcv/playlist.m3u8": 1,
-  "https://59d39900ebfb8.streamlock.net/rytqrolive/rytqrolive/chunklist.m3u8": 2,
   "https://webprod.sipse.com.mx:8080/show/merida.m3u8": 1,
   "https://vd01.streaminghd.net.ar:3113/hybrid/play.m3u8": 1,
-  "https://video01.brascast.com/juan6318/juan6318/playlist.m3u8": 1,
   "https://live-evg8.tv360.bitel.com.pe/bitel/tvempresaSRT/playlist.m3u8": 1,
-  "https://59d39900ebfb8.streamlock.net/tv10sanjuan/tv10sanjuan/playlist.m3u8": 1,
-  "https://s4.tvdatta.com:3450/live/tvenlinealive.m3u8?PlaylistM3UCL": 1,
-  "https://srt.tvdatta.com/tvenlinea/index.m3u8": 1,
-  "http://181.224.200.5:2277/play/a026/index.m3u8": 1,
+  "https://59d39900ebfb8.streamlock.net/tv10sanjuan/tv10sanjuan/playlist.m3u8": 2,
   "http://arcast.net:1935/mp/mp/playlist.m3u8": 1,
   "https://movil.ejeserver.com/live/nets.m3u8": 1,
   "https://sistemastr.tropicalmoonmedia.com/live/2C7CA6CECC9B8F8C3A07315FDA110936/21.m3u8": 1,
@@ -1195,14 +1147,12 @@
   "https://sistemastr.tropicalmoonmedia.com/live/7FFCFEC3978B68D1A2ED0A38DE96AF76/12.m3u8": 1,
   "https://s2.tvdatta.com:3753/hybrid/play.m3u8": 1,
   "https://sistemastr.tropicalmoonmedia.com/live/7C452409423F57ADC960F6405635267F/7.m3u8": 1,
-  "https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8": 1,
   "https://sistemastr.tropicalmoonmedia.com/live/56BE17DB16EB76C9F2DDB8346F4DFA4E/30.m3u8": 1,
   "https://sistemastr.tropicalmoonmedia.com/live/D8E123ACA054EF85B153C354A481A406/4.m3u8": 1,
   "http://ch14.tv/live/ch4teenlive1/playlist.m3u8": 1,
   "https://183.giatvcdn.com/ssh101/ssh101/camutv/playlist.m3u8": 1,
   "https://183.giatvcdn.com/giatv/giatv-chinique100tvenvivo/chinique100tvenvivo/playlist.m3u8": 1,
   "http://186.33.57.100:8000/play/a2s8/index.m3u8": 1,
-  "https://stream.arcast.com.ar/canal5picotruncado/canal5picotruncado/playlist.m3u8": 1,
   "https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8": 1,
   "https://tv.bitstreaming.net:8443/live/guayapetv.m3u8": 1,
   "http://186.33.57.100:8000/play/a25t/index.m3u8": 1,
@@ -1214,9 +1164,26 @@
   "https://5ca3e84a76d30.streamlock.net/teleyucatan/videoteleyucatan/playlist.m3u8": 1,
   "https://live-evg5.tv360.bitel.com.pe/bitel/telesystemSRT/playlist.m3u8": 1,
   "https://unlimited1-cl-isp.dps.live/tvu/tvu.smil/playlist.m3u8": 1,
-  "https://unlimited1-cl-isp.dps.live/tvu/tvu.smil/playlist.m3u8?PlaylistM3UCL": 1
+  "https://unlimited1-cl-isp.dps.live/tvu/tvu.smil/playlist.m3u8?PlaylistM3UCL": 1,
+  "https://183.giatvcdn.com/giatvplayout7/giatv-208730/playlist.m3u8": 1,
+  "https://60417ddeaf0d9.streamlock.net/edntv/videoedntv/playlist.m3u8": 1,
+  "https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8": 1,
+  "http://200.50.155.180:8010/play/BOLIVISIONHD/index.m3u8": 1,
+  "https://stream.arcast.com.ar/canal3/canal3/playlist.m3u8": 1,
+  "https://stream.arcast.com.ar/canal3/canal3/playlist.m3u8?PlaylistM3UCL": 1,
+  "https://secure5.todostreaming.es/live/division-alm.m3u8": 1,
+  "https://edge.essastream.com/citricotv/playlist.m3u8": 1,
+  "https://unlimited2-cl-isp.dps.live/decimatv/decimatv.smil/playlist.m3u8": 1,
+  "http://tigocloud.desdeparaguay.net:1935/dismartv/dismartv/playlist.m3u8?PlaylistM3UCL": 1,
+  "https://live-evg5.tv360.bitel.com.pe/bitel/megatv/playlist.m3u8": 1,
+  "https://polartv.webredirect.org/memfs/319ac83c-e602-4e91-8104-2b5501380b5e.m3u8": 1,
+  "https://tv.miasonovision.ec/sonovision/index.m3u8": 1,
+  "https://cdn.telepoder.online:3229/dash/stream.m3u8": 1,
+  "https://tvdatta.com:3084/live/toptvaguaytialive.m3u8": 1,
+  "https://59825a54e4454.streamlock.net:8443/william652/william652/playlist.m3u8": 1,
+  "https://59d39900ebfb8.streamlock.net/valetv_480/valetv_480/playlist.m3u8": 1
  },
- "ultima_ejecucion": "2026-12-25 19:46:09",
+ "ultima_ejecucion": "2026-12-25 23:49:37",
  "radar_resurreccion": {
   "cinemaxasia": {
    "name": "Cinemax Asia",
@@ -4763,11 +4730,6 @@
    "logo": "https://i.imgur.com/hwd7osJ.jpeg",
    "group": "Television Hispana"
   },
-  "avivamientotv": {
-   "name": "Avivamiento TV",
-   "logo": "https://i.imgur.com/ydoBp3b.png",
-   "group": "Colombia"
-  },
   "clarovisióntv": {
    "name": "Claro Visión TV",
    "logo": "https://i.imgur.com/MpTgJMJ.png",
@@ -4788,24 +4750,9 @@
    "logo": "https://i.imgur.com/KImqYnN.jpeg",
    "group": "Musica y Conciertos"
   },
-  "abn": {
-   "name": "ABN",
-   "logo": "",
-   "group": "Television Hispana"
-  },
   "alcarrizostv": {
    "name": "Alcarrizos TV",
    "logo": "https://i.ibb.co/C3fdPYGs/Alcarrizo.jpg",
-   "group": "Television Hispana"
-  },
-  "arch4teen1": {
-   "name": "AR: Ch4teen 1 HD",
-   "logo": "",
-   "group": "Television Hispana"
-  },
-  "arch4teenlive3": {
-   "name": "AR: Ch4teen Live 3 HD",
-   "logo": "",
    "group": "Television Hispana"
   },
   "entelgol+": {
@@ -5008,20 +4955,10 @@
    "logo": "",
    "group": "Television Hispana"
   },
-  "tvguniversocastelao": {
-   "name": "TVG Universo Castelao",
-   "logo": "https://graph.facebook.com/CRTVG/picture?width=200&height=200",
-   "group": "Television Hispana"
-  },
   "canal5tvmax": {
    "name": "Canal 5 TV Max",
    "logo": "https://i.imgur.com/6oihaDM.png",
    "group": "Canales Premium VIP"
-  },
-  "animezonetv": {
-   "name": "Anime Zone TV",
-   "logo": "https://i.imgur.com/AHaXlCh.png",
-   "group": "Infantil y Familiar"
   },
   "tvexitos": {
    "name": "TV Exitos",
@@ -5083,11 +5020,6 @@
    "logo": "https://i.imgur.com/edaAexc.png",
    "group": "Colombia"
   },
-  "streamforce360": {
-   "name": "StreamForce 360",
-   "logo": "https://streamforce360.com/wp-content/uploads/2026/06/logo-streamforce-30-20026-e1782248482848.png",
-   "group": "Colombia"
-  },
   "dsportsuruguaypremium": {
    "name": "DSports Uruguay Premium",
    "logo": "https://i.imgur.com/d2ZVpVo.png",
@@ -5097,36 +5029,6 @@
    "name": "Esport3",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Esport3.svg/960px-Esport3.svg.png",
    "group": "Deportes en Vivo"
-  },
-  "abejalestv": {
-   "name": "AbejalesTV",
-   "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEgao1fVZ7tV_ExJErlM5JsI8Rxv5TXJSU7ZE6p-g_qSXOiRKrAjCmX650Aw1PYv6cPqML3eKDQGZ_Z5BPYpeLwwAbZay3g4mpTVBW9Xs5D9nEVPD1i9xfOKQsRCFrOJhBgRt9L9yhfLimbu7S4Ozio2tiZ5uc45lRtyS6RjMpI-Ts1n2m_THG8K19R4STns=w800",
-   "group": "Series y Entretenimiento"
-  },
-  "corazontv": {
-   "name": "Corazon TV",
-   "logo": "https://i.imgur.com/HVdbXku.png",
-   "group": "Musica y Conciertos"
-  },
-  "infinitatv": {
-   "name": "Infinita TV",
-   "logo": "https://i.imgur.com/1nHxdkR.png",
-   "group": "Musica y Conciertos"
-  },
-  "pindintv": {
-   "name": "Pindin TV",
-   "logo": "https://i.imgur.com/UaQC0l8.jpeg",
-   "group": "Musica y Conciertos"
-  },
-  "topicalmoonrd": {
-   "name": "Topical Moon RD",
-   "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3900-294x165-FFFFFF.jpg",
-   "group": "Musica y Conciertos"
-  },
-  "tropicalmoonurbantv": {
-   "name": "Tropical Moon Urban TV",
-   "logo": "https://i.imgur.com/WcM7BP5.png",
-   "group": "Musica y Conciertos"
   },
   "arch4teenlive1": {
    "name": "AR: Ch4teen live 1 HD",
@@ -5138,11 +5040,6 @@
    "logo": "https://i.imgur.com/2Sekew2.png",
    "group": "Television Hispana"
   },
-  "camutv": {
-   "name": "Camu TV",
-   "logo": "https://i.imgur.com/3d8cLm9.jpg",
-   "group": "Television Hispana"
-  },
   "canal100chinique": {
    "name": "Canal 100 Chinique",
    "logo": "https://i.imgur.com/ygNKJXx.png",
@@ -5151,11 +5048,6 @@
   "canal4": {
    "name": "Canal 4",
    "logo": "https://i.imgur.com/5arZEgO.png",
-   "group": "Television Hispana"
-  },
-  "canalmastv": {
-   "name": "Canal Mas TV",
-   "logo": "https://i.imgur.com/rdHygJ1.png",
    "group": "Television Hispana"
   },
   "chacotv": {
@@ -5173,11 +5065,6 @@
    "logo": "https://i.imgur.com/HyXYR2o.png",
    "group": "Television Hispana"
   },
-  "mayatv": {
-   "name": "Maya TV",
-   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Maya_TV_logo.png/960px-Maya_TV_logo.png",
-   "group": "Television Hispana"
-  },
   "medioprovinciaar": {
    "name": "MedioProvincia | AR",
    "logo": "",
@@ -5188,19 +5075,9 @@
    "logo": "",
    "group": "Television Hispana"
   },
-  "planeatv": {
-   "name": "Planea TV",
-   "logo": "https://i.imgur.com/EoLhvBN.png",
-   "group": "Television Hispana"
-  },
   "soltvguatemala": {
    "name": "Sol TV (Guatemala)",
    "logo": "https://i.ibb.co/YXYv8sf/logo-soltv2.png",
-   "group": "Television Hispana"
-  },
-  "tamtv": {
-   "name": "TAM TV",
-   "logo": "https://upload.wikimedia.org/wikipedia/commons/5/56/Logo_TAM.png",
    "group": "Television Hispana"
   },
   "teleyucatan": {
@@ -5213,18 +5090,83 @@
    "logo": "https://i.imgur.com/CI4CNgL.jpeg",
    "group": "Television Hispana"
   },
-  "tvu": {
-   "name": "TVU",
-   "logo": "https://i.ibb.co/5vFMTxt/Logo-tvu.png",
-   "group": "Television Hispana"
-  },
-  "tvucl": {
-   "name": "TVU | CL",
+  "unitelsantacruz": {
+   "name": "Unitel Santa Cruz",
    "logo": "",
    "group": "Television Hispana"
   },
-  "unitelsantacruz": {
-   "name": "Unitel Santa Cruz",
+  "maxcinecomedy": {
+   "name": "Maxcine Comedy",
+   "logo": "https://gia.tv/streams/pptv/208730.png",
+   "group": "Cine y Peliculas 24/7"
+  },
+  "edntv": {
+   "name": "EDN TV",
+   "logo": "https://i.imgur.com/5fPsYTz.png",
+   "group": "Series y Entretenimiento"
+  },
+  "la2canarias": {
+   "name": "La 2 Canarias",
+   "logo": "https://i.imgur.com/iwDi3ND.png",
+   "group": "Documentales y Ciencia"
+  },
+  "venusmediaparaguay": {
+   "name": "Venus Media Paraguay",
+   "logo": "https://yt3.ggpht.com/ytc/AIdro_nZWMwLdm_Ag4eNCbhhowHXvSupNE-bCpsLWmZte1tLLq8=s200",
+   "group": "Musica y Conciertos"
+  },
+  "agrfmtv": {
+   "name": "AGR FM TV",
+   "logo": "https://i.imgur.com/tg6EjTU.png",
+   "group": "Television Hispana"
+  },
+  "bolivisionsantacruz": {
+   "name": "Bolivision Santa Cruz",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/7/75/Bolivisi%C3%B3n2025.png",
+   "group": "Television Hispana"
+  },
+  "canal3lahera": {
+   "name": "Canal 3 LaHera",
+   "logo": "",
+   "group": "Television Hispana"
+  },
+  "canal3laheraar": {
+   "name": "Canal 3 LaHera| AR",
+   "logo": "",
+   "group": "Television Hispana"
+  },
+  "canaldonana": {
+   "name": "Canal Donana",
+   "logo": "https://i.imgur.com/0WrKIxm.png",
+   "group": "Television Hispana"
+  },
+  "citricotv": {
+   "name": "Citrico TV",
+   "logo": "https://enhd.ar/wp-content/uploads/2022/01/0e4a83fc-ba5b-4f26-a333-31f8bd544bcb-300x260.jpeg",
+   "group": "Television Hispana"
+  },
+  "decimatv": {
+   "name": "Decima TV",
+   "logo": "https://i.imgur.com/eu8hDDc.png",
+   "group": "Television Hispana"
+  },
+  "dismartvpy": {
+   "name": "Dismar TV | PY",
+   "logo": "",
+   "group": "Television Hispana"
+  },
+  "telepodertv": {
+   "name": "Tele Poder TV",
+   "logo": "https://www.telepoder.online/wp-content/uploads/2024/02/cropped-cropped-Logo-PoderTV2.png",
+   "group": "Television Hispana"
+  },
+  "topfmtv": {
+   "name": "Top FM TV",
+   "logo": "https://i.imgur.com/tiNvihZ.png",
+   "group": "Television Hispana"
+  },
+  "triunfo969fmtv": {
+   "name": "Triunfo 96.9 FM TV",
    "logo": "",
    "group": "Television Hispana"
   }
